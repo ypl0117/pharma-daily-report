@@ -76,10 +76,10 @@ AI 只承担两个角色：
 1. 将项目推送到 GitHub 仓库。
 2. 在仓库 `Settings > Pages` 中选择 `GitHub Actions` 作为来源。
 3. 设置 `Actions > Variables`：
-   - `CONTACT_EMAIL`：SEC User-Agent 需要使用的联系邮箱。
    - `PUBLIC_REPORT_BASE_URL`：Pages 地址，例如 `https://name.github.io/repo`。
    - 可选：`AI_SEARCH_ENABLED=1`、`GOOGLE_NEWS_ENABLED=1`、`NOTIFY_FORMAT`。
 4. 设置 `Actions > Secrets`：
+   - `CONTACT_EMAIL`：SEC 要求的真实联系邮箱，只用于合规 User-Agent。
    - `AI_SEARCH_BASE_URL`、`AI_SEARCH_API_KEY`、`AI_SEARCH_MODEL`
    - 可选：`NOTIFY_WEBHOOK_URL`
 5. 手动运行一次 `Daily Pharma Report`，以后每天 07:50（中国标准时间）自动运行。

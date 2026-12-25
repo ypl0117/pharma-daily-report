@@ -46,8 +46,8 @@ jobs:
           AI_SEARCH_API_KEY: ${{ secrets.AI_SEARCH_API_KEY }}
           AI_SEARCH_MODEL: ${{ secrets.AI_SEARCH_MODEL }}
           GOOGLE_NEWS_ENABLED: ${{ vars.GOOGLE_NEWS_ENABLED || '0' }}
-          HTTP_USER_AGENT: ${{ format('pharma-daily-report/0.1 {0}', vars.CONTACT_EMAIL || 'contact@example.com') }}
-          SEC_USER_AGENT: ${{ format('pharma-daily-report/0.1 {0}', vars.CONTACT_EMAIL || 'contact@example.com') }}
+          HTTP_USER_AGENT: ${{ format('YPL0117 PharmaDailyReport/0.1 {0}', secrets.CONTACT_EMAIL || 'contact@example.com') }}
+          SEC_USER_AGENT: ${{ format('YPL0117 PharmaDailyReport/0.1 {0}', secrets.CONTACT_EMAIL || 'contact@example.com') }}
           NOTIFY_WEBHOOK_URL: ${{ secrets.NOTIFY_WEBHOOK_URL }}
           NOTIFY_FORMAT: ${{ vars.NOTIFY_FORMAT || 'feishu' }}
           PUBLIC_REPORT_BASE_URL: ${{ vars.PUBLIC_REPORT_BASE_URL }}
