@@ -1,0 +1,77 @@
+[
+  {
+    "source_name": "香港交易所披露易",
+    "source_kind": "hkex",
+    "title": "德琪医药自愿公告：ATG-201 触发与 UCB 全球许可协议的近期里程碑付款",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122400034_c.pdf",
+    "published_at": "2026-12-24T00:00:00Z",
+    "summary": "德琪医药就 CD19×CD3 T 细胞衔接器抗体 ATG-201 的全球独家许可协议触发 2,000 万美元近期里程碑付款。",
+    "language": "zh",
+    "company": "德琪医药",
+    "ticker": "06996",
+    "raw_id": "fixture-hkex-1",
+    "hints": {
+      "licensor": "德琪医药有限公司（HKEX: 06996）",
+      "licensee": "优时比（UCB S.A.）",
+      "asset": "ATG-201（CD19×CD3 T 细胞衔接器抗体）",
+      "indication": "B 细胞介导的自身免疫性疾病",
+      "amount": "US$20 million（近期里程碑付款）",
+      "region_stage": "全球 / 既有授权协议",
+      "notes": "一手公告。该付款为既有全球独家许可协议项下的里程碑触发。",
+      "evidence_quote": "ATG-201 全球独家许可协议项下一项近期里程碑达成并触发 2,000 万美元付款。"
+    }
+  },
+  {
+    "source_name": "PR Newswire",
+    "source_kind": "pr_newswire",
+    "title": "Antengene triggers full USD 20 million milestone under global license agreement with UCB for ATG-201",
+    "url": "https://www.prnewswire.com/news-releases/antengene-atg-201-ucb-milestone-example.html",
+    "published_at": "2026-12-24T01:30:00Z",
+    "summary": "Antengene announced the achievement of a near-term milestone under the global license agreement for ATG-201 with UCB.",
+    "language": "en",
+    "company": "Antengene Corporation Limited",
+    "raw_id": "fixture-news-1",
+    "hints": {
+      "licensor": "Antengene Corporation Limited",
+      "licensee": "UCB S.A.",
+      "asset": "ATG-201",
+      "indication": "B-cell mediated autoimmune diseases",
+      "amount": "USD 20 million",
+      "region_stage": "Global",
+      "notes": "媒体报道，与港交所一手公告交叉验证。"
+    }
+  },
+  {
+    "source_name": "巨潮资讯",
+    "source_kind": "cninfo",
+    "title": "复旦张江关于与广州医药集团全资子公司签署抗 DLL3 抗体偶联药物 BB05 许可协议的公告",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225743930.PDF",
+    "published_at": "2026-12-24T11:05:00Z",
+    "summary": "复旦张江授予国转公司抗 DLL3 抗体偶联药物 BB05 项目中国地区独占许可，首付 1.2 亿元并设研发及销售里程碑。",
+    "language": "zh",
+    "company": "上海复旦张江生物医药股份有限公司",
+    "ticker": "688505",
+    "raw_id": "fixture-cninfo-1",
+    "hints": {
+      "licensor": "上海复旦张江生物医药股份有限公司",
+      "licensee": "高校生物医药技术转移转化中心（广州）有限公司",
+      "asset": "抗 DLL3 抗体偶联药物 BB05",
+      "indication": "小细胞肺癌等 DLL3 阳性实体瘤",
+      "amount": "RMB 1.2 亿元首付 + 预计 4.1 亿元研发监管里程碑",
+      "region_stage": "中国地区 / I 期",
+      "notes": "一手公告。销售额里程碑和销售提成未披露上限，未作推测。"
+    }
+  },
+  {
+    "source_name": "巨潮资讯",
+    "source_kind": "cninfo",
+    "title": "某医疗科技公司关于收购体外诊断医疗器械资产的公告",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-12-24/excluded.PDF",
+    "published_at": "2026-12-24T10:00:00Z",
+    "summary": "本次收购标的为 medical device 和 IVD 体外诊断诊断试剂业务。",
+    "language": "zh",
+    "company": "某医疗科技公司",
+    "raw_id": "fixture-cninfo-excluded",
+    "hints": {}
+  }
+]

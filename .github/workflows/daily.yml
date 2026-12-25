@@ -1,0 +1,66 @@
+name: Daily Pharma Report
+
+on:
+  schedule:
+    # 23:50 UTC = 07:50 Asia/Shanghai on the report date.
+    - cron: "50 23 * * *"
+  workflow_dispatch:
+    inputs:
+      report_date:
+        description: "Report date (YYYY-MM-DD), blank means today in Asia/Shanghai"
+        required: false
+        type: string
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: daily-pharma-report
+  cancel-in-progress: false
+
+jobs:
+  build-and-publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: pip install -e .
+
+      - name: Collect and render
+        env:
+          AI_SEARCH_ENABLED: ${{ vars.AI_SEARCH_ENABLED || '0' }}
+          AI_SEARCH_BASE_URL: ${{ secrets.AI_SEARCH_BASE_URL }}
+          AI_SEARCH_API_KEY: ${{ secrets.AI_SEARCH_API_KEY }}
+          AI_SEARCH_MODEL: ${{ secrets.AI_SEARCH_MODEL }}
+          GOOGLE_NEWS_ENABLED: ${{ vars.GOOGLE_NEWS_ENABLED || '0' }}
+          HTTP_USER_AGENT: ${{ format('pharma-daily-report/0.1 {0}', vars.CONTACT_EMAIL || 'contact@example.com') }}
+          SEC_USER_AGENT: ${{ format('pharma-daily-report/0.1 {0}', vars.CONTACT_EMAIL || 'contact@example.com') }}
+          NOTIFY_WEBHOOK_URL: ${{ secrets.NOTIFY_WEBHOOK_URL }}
+          NOTIFY_FORMAT: ${{ vars.NOTIFY_FORMAT || 'feishu' }}
+          PUBLIC_REPORT_BASE_URL: ${{ vars.PUBLIC_REPORT_BASE_URL }}
+        run: python -m pharma_daily run --date "${{ inputs.report_date }}"
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: output
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

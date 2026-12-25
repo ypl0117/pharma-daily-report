@@ -1,0 +1,10 @@
+[Unit]
+Description=Generate the daily pharmaceutical deal report
+After=network-online.target docker.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/pharma-daily
+ExecStart=/usr/bin/docker compose run --rm pharma-daily run
+TimeoutStartSec=15min

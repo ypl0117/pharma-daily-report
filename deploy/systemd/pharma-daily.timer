@@ -1,0 +1,10 @@
+[Unit]
+Description=Run the daily pharmaceutical deal report at 07:50 Asia/Shanghai
+
+[Timer]
+OnCalendar=*-*-* 07:50:00 Asia/Shanghai
+Persistent=true
+Unit=pharma-daily.service
+
+[Install]
+WantedBy=timers.target

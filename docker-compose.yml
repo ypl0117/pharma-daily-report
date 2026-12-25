@@ -1,0 +1,10 @@
+services:
+  pharma-daily:
+    build: .
+    env_file:
+      - .env
+    volumes:
+      - ./config:/app/config:ro
+      - ./data:/app/data
+      - ./output:/app/output
+    command: ["run"]

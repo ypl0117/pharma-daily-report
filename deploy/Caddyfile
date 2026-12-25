@@ -1,0 +1,5 @@
+{$REPORT_DOMAIN:localhost} {
+    root * /opt/pharma-daily/output
+    file_server
+    header Cache-Control "no-cache"
+}

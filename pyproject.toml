@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pharma-daily-report"
+version = "0.1.0"
+description = "Automated pharmaceutical deal intelligence report"
+requires-python = ">=3.10"
+dependencies = [
+  "fonttools>=4.50,<5",
+  "Jinja2>=3.1,<4",
+  "pypdf>=5,<7",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8,<9",
+]
+
+[project.scripts]
+pharma-daily = "pharma_daily.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["pharma_daily*"]
+
+[tool.setuptools.package-data]
+pharma_daily = ["templates/*.j2"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

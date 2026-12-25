@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ report.title }}-{{ report.report_date | replace('-', '') }}</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { max-width: 100%; overflow-x: hidden; }
+    body {
+      margin: 0;
+      padding: 24px 14px;
+      background: #F7F8FA;
+      color: #1C2230;
+      font-family: "Segoe UI", "Microsoft YaHei", "PingFang SC", Arial, sans-serif;
+      font-size: 14px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: #3D586F; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .page {
+      min-width: 0;
+      max-width: 1280px;
+      margin: 0 auto;
+      background: #fff;
+      border: 1px solid #E2E6EB;
+      box-shadow: 0 2px 10px rgba(30, 40, 55, .08);
+    }
+    .brandbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 15px 32px 13px;
+      border-bottom: 1px solid #E2E6EB;
+    }
+    .wordmark {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 1.2px;
+      color: #1A1F27;
+    }
+    .wordmark span { color: #A8000C; }
+    .brand-meta {
+      text-align: right;
+      font-size: 10.5px;
+      letter-spacing: 1.4px;
+      color: #6B7785;
+    }
+    .brand-meta b { display: block; color: #1A1F27; font-size: 11px; }
+    .rpt-head { padding: 22px 32px 18px; border-bottom: 2px solid #D9DEE4; }
+    .eyebrow {
+      margin-bottom: 9px;
+      color: #6B7785;
+      font-size: 11px;
+      letter-spacing: 1.8px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      padding-bottom: 14px;
+      position: relative;
+      color: #111820;
+      font-size: 23px;
+      font-weight: 600;
+      letter-spacing: .3px;
+    }
+    h1::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 56px;
+      height: 3px;
+      background: #D6000F;
+    }
+    .rpt-sub { color: #4E5A67; font-size: 12.5px; line-height: 1.8; }
+    .rpt-sub b { color: #111820; }
+    .rpt-kpi {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding: 12px 32px 14px;
+      background: #FBFBFC;
+      border-bottom: 1px solid #E2E6EB;
+    }
+    .kpi {
+      flex: 1 1 180px;
+      min-width: 0;
+      padding: 9px 13px 10px 14px;
+      border: 1px solid #E4E8ED;
+      border-left: 3px solid #B9C2CC;
+      background: #fff;
+    }
+    .kpi.hot { background: #FFF6F6; border-color: #F0D4D4; border-left-color: #D6000F; }
+    .kpi b { display: block; color: #1A1F27; font-size: 22px; line-height: 1.25; }
+    .kpi.hot b { color: #C4000D; }
+    .kpi span { display: block; color: #4E5A67; font-size: 11.5px; font-weight: 600; }
+    .kpi i { display: block; margin-top: 3px; color: #8A95A1; font-size: 10.5px; font-style: normal; line-height: 1.55; }
+    .rpt-body { padding: 22px 32px 28px; }
+    h2 {
+      position: relative;
+      margin: 26px 0 12px;
+      padding: 0 0 8px 11px;
+      border-bottom: 1px solid #E2E6EB;
+      color: #111820;
+      font-size: 15.5px;
+      font-weight: 700;
+    }
+    h2:first-child { margin-top: 0; }
+    h2::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -1px;
+      width: 46px;
+      height: 3px;
+      background: #D6000F;
+    }
+    .badge {
+      display: inline-block;
+      margin-left: 8px;
+      padding: 2px 8px 3px;
+      color: #66727F;
+      background: #F4F6F8;
+      border: 1px solid #E2E6EB;
+      border-radius: 2px;
+      font-size: 10.5px;
+      font-weight: 600;
+      vertical-align: 2px;
+    }
+    .badge.red { color: #A8000C; background: #FFF6F6; border-color: #F0D4D4; }
+    .summary {
+      margin: 0 0 16px;
+      padding: 10px 14px;
+      border-left: 3px solid #98A4B1;
+      background: #FAFBFC;
+      color: #303B47;
+      font-size: 14px;
+      line-height: 1.9;
+    }
+    .table-wrap { width: 100%; overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    table.rpt { min-width: 1120px; table-layout: fixed; }
+    thead th {
+      padding: 9px 8px;
+      border: 1px solid #D7DDE3;
+      background: #EDEFF2;
+      color: #5C6875;
+      font-size: 12px;
+      font-weight: 600;
+      text-align: center;
+      vertical-align: middle;
+    }
+    tbody td {
+      padding: 8px 9px;
+      border: 1px solid #DDE2E8;
+      color: #2B333D;
+      vertical-align: top;
+      overflow-wrap: break-word;
+    }
+    tbody tr:nth-child(even) td { background: #F8F9FB; }
+    td.cls { background: #F1F3F6; text-align: center; font-weight: 600; color: #3A4652; }
+    td.ctr { text-align: center; }
+    td.num { font-variant-numeric: tabular-nums; }
+    td.rmk { font-size: 12.5px; line-height: 1.7; }
+    sup a { margin-left: 2px; color: #66727F; font-size: 10px; font-weight: 600; }
+    .status-confirmed { color: #17643A; font-weight: 600; }
+    .status-reported { color: #9A5B00; font-weight: 600; }
+    .empty {
+      padding: 28px 18px;
+      border: 1px dashed #C9D2DB;
+      background: #F9FAFB;
+      color: #66727F;
+      text-align: center;
+    }
+    .health-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .health {
+      padding: 10px 12px;
+      border: 1px solid #DDE2E8;
+      border-left: 3px solid #1C7C4B;
+      background: #fff;
+    }
+    .health.failed { border-left-color: #D6000F; background: #FFF8F8; }
+    .health b { display: block; font-size: 12.5px; }
+    .health span { display: block; margin-top: 2px; color: #5C6875; font-size: 11.5px; }
+    .refs {
+      margin-top: 14px;
+      padding: 16px 18px;
+      border: 1px solid #E2E6EB;
+      background: #F9FAFB;
+      font-size: 12.5px;
+      line-height: 1.85;
+    }
+    .refs h2 { margin-top: 0; }
+    .refs ol { margin: 0; padding-left: 22px; }
+    .refs li { margin-bottom: 7px; }
+    .refs a { word-break: break-all; }
+    .note {
+      margin-top: 14px;
+      padding: 10px 14px;
+      border: 1px dashed #C9D2DB;
+      background: #F9FAFB;
+      color: #66727F;
+      font-size: 12.5px;
+      line-height: 1.8;
+    }
+    details { margin-top: 12px; }
+    summary { cursor: pointer; color: #4E5A67; font-weight: 600; }
+    .rejected-list { margin: 8px 0 0; padding-left: 20px; font-size: 12.5px; }
+    .rpt-foot {
+      display: flex;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 10px 32px 14px;
+      border-top: 3px solid #98A4B1;
+      background: #F5F7F9;
+      color: #8A95A1;
+      font-size: 11px;
+    }
+    .toolbar {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 20;
+      display: flex;
+      gap: 8px;
+    }
+    .toolbar button, .toolbar a {
+      height: 38px;
+      padding: 0 14px;
+      display: inline-flex;
+      align-items: center;
+      border: 1px solid #D6DCE2;
+      border-radius: 6px;
+      background: #fff;
+      color: #374151;
+      box-shadow: 0 4px 14px rgba(31, 41, 55, .12);
+      cursor: pointer;
+      font: inherit;
+    }
+    @media (max-width: 760px) {
+      body { padding: 0; }
+      .page { border: 0; }
+      .brandbar, .rpt-head, .rpt-kpi, .rpt-body { padding-left: 16px; padding-right: 16px; }
+      .brandbar { align-items: flex-start; flex-direction: column; gap: 5px; }
+      .brand-meta { max-width: 100%; text-align: left; letter-spacing: .8px; }
+      .rpt-sub { overflow-wrap: anywhere; }
+      .rpt-kpi { display: grid; grid-template-columns: minmax(0, 1fr); }
+      .kpi { width: 100%; min-width: 0; }
+      .rpt-body { min-width: 0; }
+      .table-wrap { max-width: 100%; }
+      .rpt-foot { padding: 10px 16px 14px; flex-direction: column; }
+      .toolbar { right: 10px; bottom: 10px; }
+    }
+    @media print {
+      @page { size: A4 landscape; margin: 9mm; }
+      body { padding: 0; background: #fff; }
+      .page { max-width: none; border: 0; box-shadow: none; }
+      .toolbar { display: none !important; }
+      .rpt-kpi { background: #FBFBFC !important; }
+      * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+  <div class="brandbar">
+    <div class="wordmark">PHARMA <span>DEAL</span> INTELLIGENCE</div>
+    <div class="brand-meta"><b>BUSINESS DEVELOPMENT INTELLIGENCE</b>DAILY DEALS MONITOR</div>
+  </div>
+
+  <header class="rpt-head">
+    <div class="eyebrow">{{ report.title | upper }} | {{ report.report_date }}</div>
+    <h1>{{ report.title }}</h1>
+    <div class="rpt-sub">
+      数据窗口 <b>{{ window_display }}</b> ｜ 生成日 <b>{{ report.report_date }}</b>
+      ｜ 标的范围 <b>{{ report.scope }}</b>
+    </div>
+  </header>
+
+  <section class="rpt-kpi">
+    {% for kpi in report.kpis %}
+    <div class="kpi {% if kpi.hot %}hot{% endif %}">
+      <b>{{ kpi.value }}</b>
+      <span>{{ kpi.label }}</span>
+      <i>{{ kpi.detail }}</i>
+    </div>
+    {% endfor %}
+  </section>
+
+  <main class="rpt-body">
+    <h2>一、执行摘要<span class="badge">自动生成</span>
+      <span class="badge {% if failed_source_count %}red{% endif %}">
+        环节正常 {{ ok_source_count }} / 异常 {{ failed_source_count }}
+      </span>
+    </h2>
+    <p class="summary">{{ report.summary }}</p>
+
+    <h2>二、交易主表
+      <span class="badge red">十列固定字段</span>
+      <span class="badge">编入 {{ events | length }} 条</span>
+    </h2>
+    {% if events %}
+    <div class="table-wrap">
+      <table class="rpt">
+        <colgroup>
+          <col style="width: 7%">
+          <col style="width: 9%">
+          <col style="width: 12%">
+          <col style="width: 12%">
+          <col style="width: 17%">
+          <col style="width: 10%">
+          <col style="width: 10%">
+          <col style="width: 10%">
+          <col style="width: 6%">
+          <col style="width: 7%">
+        </colgroup>
+        <thead>
+          <tr>
+            <th>Class</th>
+            <th>披露时间</th>
+            <th>许可方 / 公司</th>
+            <th>被许可方 / 投资方</th>
+            <th>交易内容</th>
+            <th>药物 / 资产</th>
+            <th>适应症 / 方向</th>
+            <th>金额</th>
+            <th>地区 / 阶段</th>
+            <th>核验说明</th>
+          </tr>
+        </thead>
+        <tbody>
+        {% for event in events %}
+          <tr>
+            <td class="cls">{{ event.category }}</td>
+            <td class="ctr">
+              {{ event.announcement_at | display_time }}
+              {% for index in event.reference_indices %}
+              <sup><a href="#s{{ index }}">[{{ index }}]</a></sup>
+              {% endfor %}
+              <div class="status-{{ event.status }}">{{ event.status }}</div>
+            </td>
+            <td>{{ event.licensor }}</td>
+            <td>{{ event.licensee }}</td>
+            <td>{{ event.transaction }}</td>
+            <td>{{ event.asset }}</td>
+            <td>{{ event.indication }}</td>
+            <td class="num">{{ event.amount }}</td>
+            <td class="ctr">{{ event.region_stage }}</td>
+            <td class="rmk">{{ event.notes }}</td>
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    {% else %}
+    <div class="empty">当前窗口未编入交易。请同时检查下方来源健康状态，来源异常不能等同于当日无交易。</div>
+    {% endif %}
+
+    <h2>三、来源与处理健康状态<span class="badge">{{ report.source_status | length }} 个环节</span></h2>
+    <div class="health-grid">
+      {% for source in report.source_status %}
+      <div class="health {% if not source.ok %}failed{% endif %}">
+        <b>{{ source.name }} · {% if source.ok %}正常{% else %}异常{% endif %}</b>
+        <span>
+          获取 {{ source.fetched }} 条 · 相关文档 {{ source.matched }} 条 · 请求 {{ source.requests }} 次
+          {% if source.duration_ms %}· {{ source.duration_ms }} ms{% endif %}
+        </span>
+        {% if source.error %}<span>错误：{{ source.error }}</span>{% endif %}
+        {% for note in source.notes %}<span>{{ note }}</span>{% endfor %}
+      </div>
+      {% endfor %}
+    </div>
+
+    <h2>四、来源清单<span class="badge">{{ report.references | length }} 条来源</span></h2>
+    {% if report.references %}
+    <div class="refs">
+      <ol>
+        {% for source in report.references %}
+        <li id="s{{ loop.index }}">
+          <b>{{ source.source_name }}</b>
+          {% if source.published_at %}｜{{ source.published_at | display_time }}{% endif %}
+          ｜{{ source.title }}
+          ｜<a href="{{ source.url }}" target="_blank" rel="noopener">{{ source.url }}</a>
+        </li>
+        {% endfor %}
+      </ol>
+    </div>
+    {% else %}
+    <div class="empty">没有可列出的来源。</div>
+    {% endif %}
+
+    {% if report.rejected %}
+    <details>
+      <summary>查看自动排除记录（{{ report.rejected | length }} 条）</summary>
+      <ul class="rejected-list">
+        {% for item in report.rejected %}
+        <li>
+          {{ item.title }}
+          ｜<span>{{ item.reason }}</span>
+          ｜<a href="{{ item.url }}" target="_blank" rel="noopener">来源</a>
+        </li>
+        {% endfor %}
+      </ul>
+    </details>
+    {% endif %}
+
+    <h2>五、方法说明与边界</h2>
+    <div class="note">
+      {% for note in report.notes %}
+      <div>· {{ note }}</div>
+      {% endfor %}
+      <div>· confirmed 表示已命中交易所或监管一手来源；reported 表示仅由媒体或搜索候选支持。</div>
+      <div>· 金额保留披露原文，不自动推断未披露金额；具体交易条款以原始链接为准。</div>
+    </div>
+  </main>
+
+  <footer class="rpt-foot">
+    <div>DAILY DEALS MONITOR｜公开监管披露 + 公司/新闻来源 + 可选 AI 搜索发现</div>
+    <div>生成时间：{{ generated_display }}｜版本 0.1</div>
+  </footer>
+</div>
+<div class="toolbar">
+  <a href="{{ index_href }}">历史日报</a>
+  <button type="button" onclick="window.print()">打印 / PDF</button>
+</div>
+</body>
+</html>

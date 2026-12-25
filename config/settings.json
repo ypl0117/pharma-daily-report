@@ -1,0 +1,127 @@
+{
+  "report": {
+    "title": "医药交易日报",
+    "eyebrow": "PHARMA BUSINESS DEVELOPMENT INTELLIGENCE | DAILY DEALS MONITOR",
+    "timezone": "Asia/Shanghai",
+    "cutoff_time": "07:50",
+    "scope": "仅治疗性药物资产及其技术平台，不含医疗器械、IVD 诊断、医药流通、CDMO/CRO、动保农化",
+    "max_events": 40
+  },
+  "filters": {
+    "deal_terms": [
+      "授权", "授權", "许可", "許可", "许可协议", "授權協議", "独家", "獨家",
+      "合作", "联合开发", "聯合開發", "技术转让", "技術轉讓", "收购", "收購",
+      "并购", "併購", "合并", "合併", "融资", "融資", "认购", "認購", "配售",
+      "增资", "增資", "里程碑", "里程碑付款", "商业化权益", "商業化權益",
+      "开发权益", "開發權益", "license", "licence", "licensing", "collaboration",
+      "option agreement", "acquisition", "merger", "financing", "subscription",
+      "milestone", "royalty", "asset purchase", "development and commercialization"
+    ],
+    "asset_terms": [
+      "药物", "藥物", "药品", "藥品", "药业", "藥業", "治疗性", "治療性",
+      "医药", "醫藥", "制药", "製藥", "药企", "藥企", "药集团", "藥集團",
+      "抗体", "抗體", "偶联", "偶聯", "细胞治疗", "細胞治療", "基因治疗", "基因治療",
+      "疫苗", "小分子", "多肽", "制剂", "製劑", "靶点", "靶點", "适应症", "適應症",
+      "肿瘤", "腫瘤", "癌症", "自身免疫", "罕见病", "罕見病", "临床", "臨床",
+      "创新药", "創新藥", "生物医药", "生物醫藥", "biotech", "pharma",
+      "pharmaceutical", "drug", "therapy", "therapeutic", "antibody", "monoclonal",
+      "bispecific", "adc", "cell therapy", "gene therapy", "rna", "sirna", "mrna",
+      "vaccine", "small molecule", "biologic", "peptide", "oncology", "immunology",
+      "rare disease", "clinical trial", "phase 1", "phase 2", "phase 3"
+    ],
+    "financing_terms": [
+      "融资", "融資", "认购", "認購", "配售", "增资", "增資", "financing",
+      "series a", "series b", "series c", "private placement", "subscription"
+    ],
+    "acquisition_terms": [
+      "收购", "收購", "并购", "併購", "合并", "合併", "acquisition", "merger",
+      "takeover", "asset purchase"
+    ],
+    "weak_deal_terms": [
+      "合作", "合作协议", "策略合作", "战略合作", "战略合作协议", "框架合作",
+      "合作框架协议", "collaboration", "collaboration agreement",
+      "strategic collaboration", "framework agreement"
+    ],
+    "broad_asset_terms": [
+      "医药", "醫藥", "药业", "藥業", "制药", "製藥", "药企", "藥企",
+      "药集团", "藥集團", "生物医药", "生物醫藥", "pharma", "biotech",
+      "pharmaceutical"
+    ],
+    "exclude_terms": [
+      "医疗器械", "醫療器械", "medical device", "ivd", "体外诊断", "體外診斷",
+      "诊断试剂", "診斷試劑", "诊断药物", "診斷藥物", "放射性诊断", "放射性診斷",
+      "药品生产许可证变更", "藥品生產許可證變更", "药品生产许可证", "藥品生產許可證",
+      "生产许可证变更", "生產許可證變更", "许可证变更", "許可證變更", "许可证续期",
+      "許可證續期", "药品注册申请", "藥品註冊申請", "补充申请", "補充申請",
+      "医药流通", "醫藥流通", "药品配送", "藥品配送", "供应链服务", "供應鏈服務",
+      "pharmaceutical distribution", "supply chain services", "cdmo", "cro",
+      "contract development", "contract research", "veterinary", "animal health",
+      "agrochemical", "动保", "動保", "农药", "農藥"
+    ],
+    "domestic_markers": [
+      "中国", "中國", "上海", "北京", "深圳", "广州", "廣州", "苏州", "蘇州",
+      "杭州", "成都", "香港", "港交所", "巨潮", "shenzhen", "shanghai", "beijing",
+      "hong kong", "china", "hkex"
+    ],
+    "primary_source_kinds": ["hkex", "cninfo", "sec"]
+  },
+  "sources": {
+    "hkex": {
+      "enabled": true,
+      "row_range": 100,
+      "queries": [
+        {"term": "授權", "lang": "zh"},
+        {"term": "許可", "lang": "zh"},
+        {"term": "收購", "lang": "zh"},
+        {"term": "合作", "lang": "zh"},
+        {"term": "里程碑", "lang": "zh"},
+        {"term": "licence", "lang": "en"},
+        {"term": "license", "lang": "en"},
+        {"term": "acquisition", "lang": "en"},
+        {"term": "collaboration", "lang": "en"}
+      ]
+    },
+    "cninfo": {
+      "enabled": true,
+      "page_size": 30,
+      "columns": ["szse", "sse"],
+      "keywords": ["授权", "许可", "收购", "合作", "里程碑", "融资", "认购", "增资"]
+    },
+    "sec": {
+      "enabled": true,
+      "forms": ["8-K", "6-K"],
+      "queries": [
+        "\"license agreement\"",
+        "\"exclusive license\"",
+        "\"asset purchase agreement\"",
+        "\"collaboration\""
+      ]
+    },
+    "pr_newswire": {
+      "enabled": true,
+      "feed_url": "https://www.prnewswire.com/rss/news-releases-list.rss",
+      "max_items": 300
+    },
+    "google_news": {
+      "enabled": false,
+      "queries": [
+        "(pharma OR biotech) (license OR acquisition OR collaboration) when:1d",
+        "(制药 OR 生物医药) (授权 OR 收购 OR 融资) when:1d",
+        "(製藥 OR 生物醫藥) (授權 OR 收購 OR 融資) when:1d"
+      ]
+    },
+    "ai_search": {
+      "enabled": false,
+      "base_url": "",
+      "model": "",
+      "timeout_seconds": 90,
+      "response_format_json": false
+    }
+  },
+  "http": {
+    "timeout_seconds": 25,
+    "retries": 2,
+    "backoff_seconds": 1.5,
+    "rate_limit_seconds": 0.5
+  }
+}

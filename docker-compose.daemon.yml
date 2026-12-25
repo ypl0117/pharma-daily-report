@@ -1,0 +1,4 @@
+services:
+  pharma-daily:
+    command: ["daemon"]
+    restart: unless-stopped
