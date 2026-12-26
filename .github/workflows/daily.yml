@@ -2,8 +2,11 @@ name: Daily Pharma Report
 
 on:
   schedule:
-    # 23:50 UTC = 07:50 Asia/Shanghai on the report date.
+    # Three post-cutoff windows make GitHub schedule delivery resilient.
+    # 23:50 UTC = 07:50 Asia/Shanghai, 00:50 UTC = 08:50, 02:00 UTC = 10:00.
     - cron: "50 23 * * *"
+    - cron: "50 0 * * *"
+    - cron: "0 2 * * *"
   workflow_dispatch:
     inputs:
       report_date:
