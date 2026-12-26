@@ -1,0 +1,567 @@
+{
+  "report_date": "2026-12-26",
+  "title": "医药交易日报",
+  "window_start": "2026-12-24T23:50:00Z",
+  "window_end": "2026-12-25T23:50:00Z",
+  "generated_at": "2026-12-26T01:22:51.264838Z",
+  "scope": "仅治疗性药物资产及其技术平台，不含医疗器械、IVD 诊断、医药流通、CDMO/CRO、动保农化",
+  "summary": "本期共编入 2 条医药交易记录，其中 融资 2 条；confirmed 2 条、reported 0 条。已巡检 4 个来源，汇总证据 2 条，来源异常 0 个。",
+  "kpis": [
+    {
+      "value": 2,
+      "label": "窗口内交易总数",
+      "detail": "confirmed 2 · reported 0",
+      "hot": true
+    },
+    {
+      "value": 0,
+      "label": "国内交易",
+      "detail": "本期无入选记录",
+      "hot": false
+    },
+    {
+      "value": 0,
+      "label": "国外交易",
+      "detail": "本期无入选记录",
+      "hot": false
+    },
+    {
+      "value": 0,
+      "label": "收并购",
+      "detail": "本期无入选记录",
+      "hot": false
+    },
+    {
+      "value": 2,
+      "label": "融资",
+      "detail": "关于为重庆莱美隆宇药业有限公司融资授信进行担保的公告 · 浙江华海药业股份有限公司关于控股子公司增资扩股进展暨完成工商变更的公告",
+      "hot": true
+    }
+  ],
+  "events": [
+    {
+      "event_id": "48c53b3f0622e5b7",
+      "category": "融资",
+      "announcement_at": "2026-12-25T16:00:00Z",
+      "licensor": "莱美药业",
+      "licensee": "未识别",
+      "transaction": "关于为重庆莱美隆宇药业有限公司融资授信进行担保的公告",
+      "asset": "待核验",
+      "indication": "待核验",
+      "amount": "人民币2,000万元；人民币1,000万元",
+      "region_stage": "待核验",
+      "notes": "自动候选；请打开来源核验完整条款。",
+      "status": "confirmed",
+      "score": 33,
+      "source_urls": [
+        "https://static.cninfo.com.cn/finalpage/2026-12-26/1225745335.PDF"
+      ],
+      "evidence": [
+        {
+          "source_name": "巨潮资讯",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225745335.PDF",
+          "title": "关于为重庆莱美隆宇药业有限公司融资授信进行担保的公告",
+          "quote": "6.经营范围：许可项目：消毒剂生产（不含危险化学品）",
+          "published_at": "2026-12-25T16:00:00Z"
+        }
+      ],
+      "source_kinds": [
+        "cninfo"
+      ],
+      "reject_reason": ""
+    },
+    {
+      "event_id": "9f1a09511a537d89",
+      "category": "融资",
+      "announcement_at": "2026-12-25T16:00:00Z",
+      "licensor": "华海药业",
+      "licensee": "未识别",
+      "transaction": "浙江华海药业股份有限公司关于控股子公司增资扩股进展暨完成工商变更的公告",
+      "asset": "待核验",
+      "indication": "待核验",
+      "amount": "未披露",
+      "region_stage": "待核验",
+      "notes": "自动候选；请打开来源核验完整条款。",
+      "status": "confirmed",
+      "score": 22,
+      "source_urls": [
+        "https://static.cninfo.com.cn/finalpage/2026-12-26/1225745858.PDF"
+      ],
+      "evidence": [
+        {
+          "source_name": "巨潮资讯",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225745858.PDF",
+          "title": "浙江华海药业股份有限公司关于控股子公司增资扩股进展暨完成工商变更的公告",
+          "quote": "1 股票简称：华海药业 股票代码：600521 公告编号：临 2026-129 号 浙江华海药业股份有限公司 关于控股子公司增资扩股进展暨完成工商变更的公告 本公司董事会及全体董事保证本公告内容不存在任何虚假记载、误导性陈 述或者重大遗漏，并对其内容的真实性、准确性和完整性承担法律责任。 一、交易概述 浙江华海药业股份有限公司（以下简称“华海药业”或“公司”）于 2026 年 10 月 15 日召开第九届董事会第十七次临时会议，审议通过《关于控股子公司增 资扩股并引入投资人的议案》，同意公司控股子公司上海华奥泰生物药业股份有 限公司（以下简称“华奥泰”）通过增资扩股的方式引入长三角创业投资引…",
+          "published_at": "2026-12-25T16:00:00Z"
+        }
+      ],
+      "source_kinds": [
+        "cninfo"
+      ],
+      "reject_reason": ""
+    }
+  ],
+  "references": [
+    {
+      "source_name": "巨潮资讯",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225745335.PDF",
+      "title": "关于为重庆莱美隆宇药业有限公司融资授信进行担保的公告",
+      "quote": "6.经营范围：许可项目：消毒剂生产（不含危险化学品）",
+      "published_at": "2026-12-25T16:00:00Z"
+    },
+    {
+      "source_name": "巨潮资讯",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225745858.PDF",
+      "title": "浙江华海药业股份有限公司关于控股子公司增资扩股进展暨完成工商变更的公告",
+      "quote": "1 股票简称：华海药业 股票代码：600521 公告编号：临 2026-129 号 浙江华海药业股份有限公司 关于控股子公司增资扩股进展暨完成工商变更的公告 本公司董事会及全体董事保证本公告内容不存在任何虚假记载、误导性陈 述或者重大遗漏，并对其内容的真实性、准确性和完整性承担法律责任。 一、交易概述 浙江华海药业股份有限公司（以下简称“华海药业”或“公司”）于 2026 年 10 月 15 日召开第九届董事会第十七次临时会议，审议通过《关于控股子公司增 资扩股并引入投资人的议案》，同意公司控股子公司上海华奥泰生物药业股份有 限公司（以下简称“华奥泰”）通过增资扩股的方式引入长三角创业投资引…",
+      "published_at": "2026-12-25T16:00:00Z"
+    }
+  ],
+  "source_status": [
+    {
+      "name": "香港交易所披露易",
+      "kind": "hkex",
+      "ok": true,
+      "fetched": 0,
+      "matched": 0,
+      "requests": 9,
+      "duration_ms": 22184,
+      "error": "",
+      "notes": []
+    },
+    {
+      "name": "巨潮资讯",
+      "kind": "cninfo",
+      "ok": true,
+      "fetched": 67,
+      "matched": 2,
+      "requests": 16,
+      "duration_ms": 23297,
+      "error": "",
+      "notes": []
+    },
+    {
+      "name": "SEC EDGAR",
+      "kind": "sec",
+      "ok": true,
+      "fetched": 0,
+      "matched": 0,
+      "requests": 4,
+      "duration_ms": 3846,
+      "error": "",
+      "notes": [
+        "SEC 全文检索只提供文件日期，精确披露时间以最终公告页为准"
+      ]
+    },
+    {
+      "name": "PR Newswire",
+      "kind": "pr_newswire",
+      "ok": true,
+      "fetched": 13,
+      "matched": 0,
+      "requests": 1,
+      "duration_ms": 49,
+      "error": "",
+      "notes": []
+    },
+    {
+      "name": "PDF 正文抽取",
+      "kind": "pdf_enrich",
+      "ok": true,
+      "fetched": 4,
+      "matched": 4,
+      "requests": 4,
+      "duration_ms": 4650,
+      "error": "",
+      "notes": [
+        "仅用于已经命中交易关键词的一手公告 PDF；最多读取前 6 页"
+      ]
+    },
+    {
+      "name": "搜索式 AI",
+      "kind": "ai_search",
+      "ok": true,
+      "fetched": 0,
+      "matched": 0,
+      "requests": 0,
+      "duration_ms": 0,
+      "error": "",
+      "notes": [
+        "未配置 API 或本次运行已跳过"
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "title": "喜临门健康睡眠科技股份公司关于授权公司及子公司与相关债权人债务和解的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225747046.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-25T16:00:00Z"
+    },
+    {
+      "title": "关于向不特定对象发行可转换公司债券决议及相关授权延期的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225746574.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-25T16:00:00Z"
+    },
+    {
+      "title": "关于向银行申请贷款额度及相关授权的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225745945.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-25T16:00:00Z"
+    },
+    {
+      "title": "关于延长公司2025年度向特定对象发行A股股票方案股东会决议及相关授权有效期的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225745430.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-25T16:00:00Z"
+    },
+    {
+      "title": "宝胜科技创新股份有限公司董事会授权管理办法",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225745306.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-25T16:00:00Z"
+    },
+    {
+      "title": "关于延长公司发行股份及支付现金购买资产并募集配套资金相关股东会决议有效期及相关授权期限的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225745145.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-25T16:00:00Z"
+    },
+    {
+      "title": "关于收购控股子公司长园共创少数股权并向长园共创增资的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225747766.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-25T16:00:00Z"
+    },
+    {
+      "title": "关于程俊先生要约收购公司股份的第三次提示性公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225747679.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-25T16:00:00Z"
+    },
+    {
+      "title": "云南能源投资股份有限公司关于收购全资子公司云南省盐业有限公司非公开协议转让的宁蒗云能新能源有限公司100%股权并向其增资的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225747488.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-25T16:00:00Z"
+    },
+    {
+      "title": "招商证券股份有限公司关于广西粤桂广业控股股份有限公司全资子公司收购广东宝晶新材料有限公司60%股权暨关联交易的核查意见",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225747477.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-25T16:00:00Z"
+    },
+    {
+      "title": "关于全资子公司收购广东宝晶新材料有限公司60%股权暨关联交易的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225747476.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-25T16:00:00Z"
+    },
+    {
+      "title": "关于全资子公司收购皇氏集团遵义乳业有限公司20%股权的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225747158.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-25T16:00:00Z"
+    },
+    {
+      "title": "北京双洲科技有限公司拟收购股权涉及的厦门海晟融创信息技术有限公司股东全部权益价值资产评估报告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225746940.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-25T16:00:00Z"
+    },
+    {
+      "title": "甬兴证券有限公司关于《龙元建设集团股份有限公司要约收购报告书摘要》之财务顾问意见",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225746847.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-25T16:00:00Z"
+    },
+    {
+      "title": "龙元建设集团股份有限公司要约收购报告书摘要",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225746843.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-25T16:00:00Z"
+    },
+    {
+      "title": "龙元建设关于收到要约收购报告书摘要的提示性公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225746842.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-25T16:00:00Z"
+    },
+    {
+      "title": "关联交易进展暨收购标的完成工商变更备案登记的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225746385.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-25T16:00:00Z"
+    },
+    {
+      "title": "关于收购杭州金松优诺电器有限公司股权并对其增资暨关联交易的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225746117.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-25T16:00:00Z"
+    },
+    {
+      "title": "关于继续收购控股子公司湖南坛坛香食品科技有限公司股权的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225746073.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-25T16:00:00Z"
+    },
+    {
+      "title": "江苏四环生物股份有限公司关于收购中润药业有限公司部分股权的进展公告（二）",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225745990.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "命中排除范围：医疗器械、醫療器械",
+      "published_at": "2026-12-25T16:00:00Z"
+    },
+    {
+      "title": "新疆天润乳业股份有限公司关于2023年现金收购资产事项完成的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225745549.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-25T16:00:00Z"
+    },
+    {
+      "title": "上海亚虹模具股份有限公司关于上海飞科投资有限公司要约收购公司股份交割完成的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225745542.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-25T16:00:00Z"
+    },
+    {
+      "title": "关于现金收购东莞市华泽电子科技有限公司55%股权的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-25/1225747065.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-25T10:54:07Z"
+    },
+    {
+      "title": "关于以自有资金收购上海聚珀科技有限公司控制权进展暨完成工商变更登记的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-25/1225746088.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-25T09:40:10Z"
+    },
+    {
+      "title": "关于全资企业对外投资收购股权的进展公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-25/1225745820.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-25T09:20:07Z"
+    },
+    {
+      "title": "浙江医药与私募基金合作投资公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225747687.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "仅命中一般合作和泛医药公司名称，未发现具体药物资产交易",
+      "published_at": "2026-12-25T16:00:00Z"
+    },
+    {
+      "title": "关于公司及子公司2026年度融资及担保额度的进展公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225747437.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-25T16:00:00Z"
+    },
+    {
+      "title": "喜临门健康睡眠科技股份公司债务性融资管理制度（2026年12月）",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225747042.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-25T16:00:00Z"
+    },
+    {
+      "title": "广西梧州中恒集团股份有限公司关于控股子公司为其控股公司融资授信提供担保的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225746781.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-25T16:00:00Z"
+    },
+    {
+      "title": "关于申请注册发行银行间债券市场债务融资工具的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225746706.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-25T16:00:00Z"
+    },
+    {
+      "title": "华安证券股份有限公司2026年度第三期短期融资券兑付完成公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225746584.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-25T16:00:00Z"
+    },
+    {
+      "title": "内蒙古蒙电华能热电股份有限公司关于超短期融资券发行公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225745596.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-25T16:00:00Z"
+    },
+    {
+      "title": "河南中原高速公路股份有限公司关于申请统一注册债务融资工具的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225745526.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-25T16:00:00Z"
+    },
+    {
+      "title": "桐昆集团股份有限公司关于2026年度第四期超短期融资券到期兑付的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225745502.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-25T16:00:00Z"
+    },
+    {
+      "title": "关于为全资子公司债务融资提供担保的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225745415.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-25T16:00:00Z"
+    },
+    {
+      "title": "关于为重庆迈迪科医疗科技有限公司融资授信进行担保的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225745334.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "命中排除范围：医疗器械、醫療器械",
+      "published_at": "2026-12-25T16:00:00Z"
+    },
+    {
+      "title": "关于全资子公司开展融资租赁业务暨公司为全资子公司提供担保的进展公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-25/1225746668.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-25T10:26:10Z"
+    },
+    {
+      "title": "关于全资子公司以部分自有资产抵押向银行申请授信暨公司融资租赁业务的进展并以应收账款追加质押的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-25/1225746669.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-25T10:26:08Z"
+    },
+    {
+      "title": "关于供应链融资客户还款逾期的进展公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-25/1225746001.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-25T10:18:10Z"
+    },
+    {
+      "title": "关于2026年度向金融机构申请融资额度提供担保暨关联交易的进展公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-25/1225745877.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-25T09:22:08Z"
+    },
+    {
+      "title": "关于公司及全资子公司向银行申请融资暨对外担保的进展公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-25/1225745146.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-25T08:02:09Z"
+    },
+    {
+      "title": "北京海润天睿律师事务所关于安阳钢铁股份有限公司2026年度向特定对象发行股票发行过程及认购对象合规性的法律意见书",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225747127.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-25T16:00:00Z"
+    },
+    {
+      "title": "关于安阳钢铁股份有限公司2026年度向特定对象发行A股股票并在主板上市发行过程和认购对象合规性的报告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225747123.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-25T16:00:00Z"
+    },
+    {
+      "title": "浙江海正生物材料股份有限公司关于认购对象出具特定期间不减持公司股票承诺函的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225747030.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-25T16:00:00Z"
+    },
+    {
+      "title": "浙江海正生物材料股份有限公司关于与特定对象签署附条件生效的股份认购协议暨关联交易的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225746996.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-25T16:00:00Z"
+    },
+    {
+      "title": "浙江海正生物材料股份有限公司向特定对象发行股票不存在直接或通过利益相关方向参与认购的投资者提供财务资助或补偿事宜的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225746994.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-25T16:00:00Z"
+    },
+    {
+      "title": "关于2026年度以简易程序向特定对象发行股票不存在直接或通过利益相关方向参与认购的投资者提供财务资助或补偿的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225746977.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-25T16:00:00Z"
+    },
+    {
+      "title": "关于全资子公司增资扩股引入投资者暨公司放弃优先认购权的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225746955.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-25T16:00:00Z"
+    },
+    {
+      "title": "福莱新材关于放弃全资子公司上海福聚源新材料有限公司优先认购权进展暨完成工商变更登记的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225745366.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-25T16:00:00Z"
+    },
+    {
+      "title": "关于设立合伙企业引入长期投资者暨对控股子公司增资的进展公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225747673.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-25T16:00:00Z"
+    }
+  ],
+  "notes": [
+    "自动日报覆盖公开披露，对无公告、无通稿的私募合作可能存在遗漏。",
+    "未配置搜索式 AI 时，仅运行固定监管和 RSS 来源。"
+  ],
+  "quality": {
+    "status": "ok",
+    "reason": "全部已启用采集来源成功",
+    "attempted_sources": 4,
+    "successful_sources": 4,
+    "failed_sources": 0,
+    "minimum_successful_sources": 1,
+    "successful_names": [
+      "香港交易所披露易",
+      "巨潮资讯",
+      "SEC EDGAR",
+      "PR Newswire"
+    ],
+    "failed_names": []
+  },
+  "all_sources_ok": true
+}
