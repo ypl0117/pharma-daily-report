@@ -1,0 +1,583 @@
+{
+  "report_date": "2026-12-25",
+  "title": "医药交易日报",
+  "window_start": "2026-12-23T23:50:00Z",
+  "window_end": "2026-12-24T23:50:00Z",
+  "generated_at": "2026-12-26T01:19:06.140598Z",
+  "scope": "仅治疗性药物资产及其技术平台，不含医疗器械、IVD 诊断、医药流通、CDMO/CRO、动保农化",
+  "summary": "本期共编入 2 条医药交易记录，其中 国内交易 2 条；confirmed 2 条、reported 0 条。已巡检 4 个来源，汇总证据 3 条，来源异常 0 个。",
+  "kpis": [
+    {
+      "value": 2,
+      "label": "窗口内交易总数",
+      "detail": "confirmed 2 · reported 0",
+      "hot": true
+    },
+    {
+      "value": 2,
+      "label": "国内交易",
+      "detail": "复旦张江关于与广州医药集团有限公司全资子公司签署《许可、开发与商业化协议》的公告 · 自願公告 觸發向優時比(UCB)收取2,000萬美元的ATG-201近期里程碑付款：公告及通告 - [其他-業務發展最新情況]",
+      "hot": true
+    },
+    {
+      "value": 0,
+      "label": "国外交易",
+      "detail": "本期无入选记录",
+      "hot": false
+    },
+    {
+      "value": 0,
+      "label": "收并购",
+      "detail": "本期无入选记录",
+      "hot": false
+    },
+    {
+      "value": 0,
+      "label": "融资",
+      "detail": "本期无入选记录",
+      "hot": false
+    }
+  ],
+  "events": [
+    {
+      "event_id": "53250b599782a6c1",
+      "category": "国内交易",
+      "announcement_at": "2026-12-24T16:00:00Z",
+      "licensor": "复旦张江",
+      "licensee": "广州医药集团有限公司全资子公司",
+      "transaction": "复旦张江关于与广州医药集团有限公司全资子公司签署《许可、开发与商业化协议》的公告",
+      "asset": "BB05",
+      "indication": "小细胞肺癌",
+      "amount": "首付：人民币12,000.00万元；里程碑：人民币41,000.00万元",
+      "region_stage": "中国 / I 期",
+      "notes": "自动候选；请打开来源核验完整条款。",
+      "status": "confirmed",
+      "score": 156,
+      "source_urls": [
+        "https://static.cninfo.com.cn/finalpage/2026-12-25/1225743930.PDF",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122401108_c.pdf"
+      ],
+      "evidence": [
+        {
+          "source_name": "巨潮资讯",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-25/1225743930.PDF",
+          "title": "复旦张江关于与广州医药集团有限公司全资子公司签署《许可、开发与商业化协议》的公告",
+          "quote": "《许可、开发与商业化协议》的公告",
+          "published_at": "2026-12-24T16:00:00Z"
+        },
+        {
+          "source_name": "香港交易所披露易",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122401108_c.pdf",
+          "title": "內幕消息-與廣藥集團之附屬公司訂立許可、開發與商業化協議",
+          "quote": "授權國轉公司就本公司研發的抗 DLL3 抗體偶聯 BB05 項目相關化合物及以許可化合物作為",
+          "published_at": "2026-12-24T11:05:00Z"
+        }
+      ],
+      "source_kinds": [
+        "cninfo",
+        "hkex"
+      ],
+      "reject_reason": ""
+    },
+    {
+      "event_id": "a1633b623bad432f",
+      "category": "国内交易",
+      "announcement_at": "2026-12-24T00:00:00Z",
+      "licensor": "德琪醫藥－Ｂ",
+      "licensee": "優時比(UCB)",
+      "transaction": "自願公告 觸發向優時比(UCB)收取2,000萬美元的ATG-201近期里程碑付款：公告及通告 - [其他-業務發展最新情況]",
+      "asset": "ATG-201",
+      "indication": "待核验",
+      "amount": "里程碑：2,000萬美元",
+      "region_stage": "待核验",
+      "notes": "自动候选；请打开来源核验完整条款。",
+      "status": "confirmed",
+      "score": 19,
+      "source_urls": [
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122400034_c.pdf"
+      ],
+      "evidence": [
+        {
+          "source_name": "香港交易所披露易",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122400034_c.pdf",
+          "title": "自願公告 觸發向優時比(UCB)收取2,000萬美元的ATG-201近期里程碑付款",
+          "quote": "ᙃ೯ΣᎴࣛˢ (UCB) ϗ՟2,000 ຬߕʩٙ ATG-201 ڐಂԢ೻຦˹ಛ",
+          "published_at": "2026-12-24T00:00:00Z"
+        }
+      ],
+      "source_kinds": [
+        "hkex"
+      ],
+      "reject_reason": ""
+    }
+  ],
+  "references": [
+    {
+      "source_name": "巨潮资讯",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-25/1225743930.PDF",
+      "title": "复旦张江关于与广州医药集团有限公司全资子公司签署《许可、开发与商业化协议》的公告",
+      "quote": "《许可、开发与商业化协议》的公告",
+      "published_at": "2026-12-24T16:00:00Z"
+    },
+    {
+      "source_name": "香港交易所披露易",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122401108_c.pdf",
+      "title": "內幕消息-與廣藥集團之附屬公司訂立許可、開發與商業化協議",
+      "quote": "授權國轉公司就本公司研發的抗 DLL3 抗體偶聯 BB05 項目相關化合物及以許可化合物作為",
+      "published_at": "2026-12-24T11:05:00Z"
+    },
+    {
+      "source_name": "香港交易所披露易",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122400034_c.pdf",
+      "title": "自願公告 觸發向優時比(UCB)收取2,000萬美元的ATG-201近期里程碑付款",
+      "quote": "ᙃ೯ΣᎴࣛˢ (UCB) ϗ՟2,000 ຬߕʩٙ ATG-201 ڐಂԢ೻຦˹ಛ",
+      "published_at": "2026-12-24T00:00:00Z"
+    }
+  ],
+  "source_status": [
+    {
+      "name": "香港交易所披露易",
+      "kind": "hkex",
+      "ok": true,
+      "fetched": 48,
+      "matched": 2,
+      "requests": 9,
+      "duration_ms": 25579,
+      "error": "",
+      "notes": []
+    },
+    {
+      "name": "巨潮资讯",
+      "kind": "cninfo",
+      "ok": true,
+      "fetched": 39,
+      "matched": 1,
+      "requests": 16,
+      "duration_ms": 19519,
+      "error": "",
+      "notes": []
+    },
+    {
+      "name": "SEC EDGAR",
+      "kind": "sec",
+      "ok": true,
+      "fetched": 12,
+      "matched": 0,
+      "requests": 4,
+      "duration_ms": 3739,
+      "error": "",
+      "notes": [
+        "SEC 全文检索只提供文件日期，精确披露时间以最终公告页为准"
+      ]
+    },
+    {
+      "name": "PR Newswire",
+      "kind": "pr_newswire",
+      "ok": true,
+      "fetched": 7,
+      "matched": 0,
+      "requests": 1,
+      "duration_ms": 65,
+      "error": "",
+      "notes": []
+    },
+    {
+      "name": "PDF 正文抽取",
+      "kind": "pdf_enrich",
+      "ok": true,
+      "fetched": 3,
+      "matched": 3,
+      "requests": 3,
+      "duration_ms": 3316,
+      "error": "",
+      "notes": [
+        "仅用于已经命中交易关键词的一手公告 PDF；最多读取前 6 页"
+      ]
+    },
+    {
+      "name": "搜索式 AI",
+      "kind": "ai_search",
+      "ok": true,
+      "fetched": 0,
+      "matched": 0,
+      "requests": 0,
+      "duration_ms": 0,
+      "error": "",
+      "notes": [
+        "未配置 API 或本次运行已跳过"
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "title": "根據一般授權發行新股份以進行債務資本化",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1224/2026122401326_c.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-24T13:19:00Z"
+    },
+    {
+      "title": "根據一般授權完成認購新股",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1224/2026122401160_c.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-24T11:34:00Z"
+    },
+    {
+      "title": "關連交易 根據特別授權以認購方式發行新股份",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122401132_c.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-24T11:15:00Z"
+    },
+    {
+      "title": "執行董事、公司秘書及授權代表之變更； 委任主席； 委任非執行董事; 獨立非執行董事之變更; 及 董事會委員會組成變動",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122400842_c.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-24T09:50:00Z"
+    },
+    {
+      "title": "公司秘書及授權代表變更",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122400585_c.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-24T08:31:00Z"
+    },
+    {
+      "title": "有關根據一般授權配售新股份之補充公告",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122400565_c.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-24T08:28:00Z"
+    },
+    {
+      "title": "(1)收購目標公司全部已發行股本之67%， 涉及根據一般授權發行代價股份及成立合營公司；及 (2)根據特別授權發行非上市認股權證",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122400557_c.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-24T08:27:00Z"
+    },
+    {
+      "title": "(1)建議更新購回H股的一般授權； 及 (2)2027年第一次臨時股東會通告",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122400549_c.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-24T08:23:00Z"
+    },
+    {
+      "title": "延遲寄發有關 (1) 關連交易 – 根據特別授權認購新股份； (2) 申請清洗豁免；及 (3) 主要交易 – 收購目標公司51%股權的通函",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122400475_c.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-24T07:24:00Z"
+    },
+    {
+      "title": "(1) 董事及首席執行官辭任； (2) 董事委任及董事會委員會組成變更；及 (3) 授權代表變更",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122400324_c.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-24T05:41:00Z"
+    },
+    {
+      "title": "根據一般授權配售新股份完成",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122400206_c.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-24T04:37:00Z"
+    },
+    {
+      "title": "持續關連交易 續訂冠名及肖像權許可框架協議",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122401410_c.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-24T14:38:00Z"
+    },
+    {
+      "title": "(1) 續新持續關連交易；(2) 非常重大收購事項及關連交易－債務清償交易；及股東特別大會通告",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122401416_c.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-24T14:51:00Z"
+    },
+    {
+      "title": "有關收購目標公司全部股權的主要交易",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122401316_c.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-24T13:14:00Z"
+    },
+    {
+      "title": "有關收購設備的須予披露交易",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122401308_c.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-24T13:08:00Z"
+    },
+    {
+      "title": "主要交易 - 收購目標公司20%股權； 及 臨時股東會通告",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122401268_c.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-24T12:43:00Z"
+    },
+    {
+      "title": "有關非常重大的出售事項及非常重大的收購事項之業績承諾及補償協議的補充協議以及調整勝利對價股份發行價及數目",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122401170_c.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-24T11:40:00Z"
+    },
+    {
+      "title": "聯合公告 - 有關新百利融資有限公司代表要約人就收購賓仕國際控股有限公司股份提出的無條件強制性現金要約 - (1)要約截止；(2)要約結果；(3)要約結算；(4)本公司的公眾持股量；(5)董事及董事委員會組成變動；及(6)董事會主席及本集團行政總裁變動",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122401064_c.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-24T10:57:00Z"
+    },
+    {
+      "title": "致非登記持有人之通知信函及申請表格 - 刊發通函(非常重大收購事項有關收購上海境觀智能科技有限公司100%股權)及股東特別大會通告",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122400735_c.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-24T09:11:00Z"
+    },
+    {
+      "title": "致登記股東之通知信函及更改申請表格 - 刊發通函 (非常重大收購事項有關收購上海境觀智能科技有限公司100%股權)、股東特別大會通告及代表委任表格",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122400695_c.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-24T09:06:00Z"
+    },
+    {
+      "title": "完成有關收購目標公司100%股權的須予披露交易",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122400683_c.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-24T09:00:00Z"
+    },
+    {
+      "title": "須予披露及關連交易 - 就收購協議有關認沽期權之第二次修訂",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122400673_c.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-24T08:55:00Z"
+    },
+    {
+      "title": "非常重大收購事項 有關收購上海境觀智能科技有限公司100%股權 及 股東特別大會通告",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122400647_c.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-24T08:46:00Z"
+    },
+    {
+      "title": "根據《收購守則》規則22作出的交易披露",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122400183_c.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-24T04:31:00Z"
+    },
+    {
+      "title": "根據《收購守則》規則22作出的交易披露",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122400184_c.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-24T04:31:00Z"
+    },
+    {
+      "title": "根據《收購守則》規則22作出的交易披露",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122400182_c.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-24T04:31:00Z"
+    },
+    {
+      "title": "根據《收購守則》規則22作出的交易披露",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122400178_c.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-24T04:31:00Z"
+    },
+    {
+      "title": "根據《收購守則》規則22作出的交易披露",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122400176_c.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-24T04:31:00Z"
+    },
+    {
+      "title": "根據《收購守則》規則22作出的交易披露",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122400175_c.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-24T04:31:00Z"
+    },
+    {
+      "title": "須予披露交易 - 收購克州嘉鑫礦業開發有限責任公司70%股權",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122400192_c.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-24T04:30:00Z"
+    },
+    {
+      "title": "持續關連交易 - 2026年金融服務合作協議",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122400725_c.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-24T09:10:00Z"
+    },
+    {
+      "title": "自願性公告 - 有關可能合作營運「交通融屏」項目之意向書",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1224/2026122400613_c.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-24T08:35:00Z"
+    },
+    {
+      "title": "自願公告 資本和業務合作協議",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122400497_c.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-24T07:42:00Z"
+    },
+    {
+      "title": "(1) RENEWAL OF CONTINUING CONNECTED TRANSACTIONS; (2) VERY SUBSTANTIAL ACQUISITION AND CONNECTED TRANSACTION - DEBT SETTLEMENT TRANSACTIONS; AND NOTICE OF EXTRAORDINARY GENERAL MEETING",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122401415.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-24T14:51:00Z"
+    },
+    {
+      "title": "MAJOR TRANSACTION IN RELATION TO THE ACQUISITION OF ENTIRE EQUITY INTEREST IN THE TARGET COMPANY",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122401315.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-24T13:14:00Z"
+    },
+    {
+      "title": "DISCLOSEABLE TRANSACTION IN RELATION TO THE ACQUISITION OF EQUIPMENT",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122401307.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-24T13:08:00Z"
+    },
+    {
+      "title": "MAJOR TRANSACTION - ACQUISITION OF 20% EQUITY INTERESTS IN THE TARGET COMPANY; AND NOTICE OF THE EXTRAORDINARY GENERAL MEETING",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122401267.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-24T12:43:00Z"
+    },
+    {
+      "title": "SUPPLEMENTAL AGREEMENTS TO THE PERFORMANCE COMMITMENT AND COMPENSATION AGREEMENTS AND ADJUSTMENTS TO THE ISSUE PRICE AND THE NUMBER OF THE CONSIDERATION SHENGLI SHARES IN RELATION TO THE VERY SUBSTANTIAL DISPOSAL AND THE VERY SUBSTANTIAL ACQUISITION",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122401169.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-24T11:40:00Z"
+    },
+    {
+      "title": "Notification Letter and Request Form to Non-Registered Holders - Notice of publication of Circular (Very Substantial Acquisition in relation to the acquisition of 100% equity interest in Shanghai Jingguan Intelligent Technology co., Ltd.) and Notice of EGM",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122400734.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-24T09:11:00Z"
+    },
+    {
+      "title": "Notification Letter and Change Request Form to Registered Shareholders - Notice of publication of Circular (Very Substantial Acquisition in relation to the acquisition of 100% equity interest in Shanghai Jingguan Intelligent Technology co., Ltd.), Notice of EGM and Proxy Form",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122400694.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-24T09:06:00Z"
+    },
+    {
+      "title": "COMPLETION OF DISCLOSEABLE TRANSACTION IN RELATION TO THE ACQUISITION OF 100% EQUITY INTEREST IN THE TARGET COMPANY",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122400682.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-24T09:00:00Z"
+    },
+    {
+      "title": "Discloseable and Connected Transaction - Second Amendment to the Acquisition Agreement in relation to the Put Option",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122400672.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-24T08:55:00Z"
+    },
+    {
+      "title": "VERY SUBSTANTIAL ACQUISITION IN RELATION TO THE ACQUISITION OF 100% EQUITY INTEREST IN SHANGHAI JINGGUAN INTELLIGENT TECHNOLOGY CO., LTD. AND NOTICE OF EXTRAORDINARY GENERAL MEETING",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122400646.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-24T08:46:00Z"
+    },
+    {
+      "title": "COMPLETION OF MAJOR TRANSACTION IN RELATION TO (1) ACQUISITION OF 67% OF THE ENTIRE ISSUED SHARE CAPITAL IN THE TARGET COMPANY INVOLVING ISSUANCE OF CONSIDERATION SHARES UNDER GENERAL MANDATE AND FORMATION OF JOINT VENTURE COMPANY; AND (2) ISSUANCE OF UNLISTED WARRANTS UNDER SPECIFIC MANDATE",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122400556.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-24T08:27:00Z"
+    },
+    {
+      "title": "DELAY IN DESPATCH OF CIRCULAR RELATING TO (1) CONNECTED TRANSACTION - SUBSCRIPTION OF NEW SHARES UNDER SPECIFIC MANDATE; (2) APPLICATION FOR WHITEWASH WAIVER; AND (3) MAJOR TRANSACTION - ACQUISITION OF 51% EQUITY INTEREST IN THE TARGET COMPANY",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122400474.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-24T07:24:00Z"
+    },
+    {
+      "title": "DISCLOSEABLE TRANSACTION - ACQUISITION OF 70% EQUITY INTEREST IN KEZHOU JIAXIN MINING DEVELOPMENT CO., LTD.",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122400191.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-24T04:30:00Z"
+    },
+    {
+      "title": "北京市中伦（广州）律师事务所关于深圳市裕同包装科技股份有限公司2026年股票期权激励计划授权事项的法律意见书",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-25/1225743972.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-24T16:00:00Z"
+    },
+    {
+      "title": "关于授权公司及控股子公司提供对外担保额度的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-25/1225743294.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-24T16:00:00Z"
+    },
+    {
+      "title": "关于新增募集资金专户并授权签订募集资金监管协议的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225743701.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-24T10:40:07Z"
+    },
+    {
+      "title": "关于全资子公司广西飞南危险废物经营许可证获准续期的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225742632.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-24T08:58:10Z"
+    }
+  ],
+  "notes": [
+    "自动日报覆盖公开披露，对无公告、无通稿的私募合作可能存在遗漏。",
+    "未配置搜索式 AI 时，仅运行固定监管和 RSS 来源。"
+  ],
+  "quality": {
+    "status": "ok",
+    "reason": "全部已启用采集来源成功",
+    "attempted_sources": 4,
+    "successful_sources": 4,
+    "failed_sources": 0,
+    "minimum_successful_sources": 1,
+    "successful_names": [
+      "香港交易所披露易",
+      "巨潮资讯",
+      "SEC EDGAR",
+      "PR Newswire"
+    ],
+    "failed_names": []
+  },
+  "all_sources_ok": true
+}
