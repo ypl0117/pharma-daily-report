@@ -82,7 +82,7 @@ AI 只承担两个角色：
    - `CONTACT_EMAIL`：SEC 要求的真实联系邮箱，只用于合规 User-Agent。
    - `AI_SEARCH_BASE_URL`、`AI_SEARCH_API_KEY`、`AI_SEARCH_MODEL`
    - 可选：`NOTIFY_WEBHOOK_URL`
-5. 手动运行一次 `Daily Pharma Report`，以后每天 07:50（中国标准时间）自动运行。
+5. 手动运行一次 `Daily Pharma Report`，以后每天 08:15（中国标准时间）尝试自动运行；数据窗口仍截至 07:50。
 
 所有设备访问 `PUBLIC_REPORT_BASE_URL/index.html` 即可查看历史日报。
 
