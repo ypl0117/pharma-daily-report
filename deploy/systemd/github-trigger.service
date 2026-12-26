@@ -1,0 +1,11 @@
+[Unit]
+Description=Check today's report and trigger the GitHub workflow if missing
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/pharma-daily
+EnvironmentFile=/opt/pharma-daily/.env
+ExecStart=/opt/pharma-daily/.venv/bin/python -m pharma_daily trigger-github --repository ypl0117/pharma-daily-report
+TimeoutStartSec=3min

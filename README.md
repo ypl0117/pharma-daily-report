@@ -103,6 +103,16 @@ PUBLIC_REPORT_BASE_URL=https://ypl0117.github.io/pharma-daily-report \
 
 该命令先检查公网当天日报；存在则跳过，缺失时才调用 GitHub `workflow_dispatch`。Token 使用仅限该仓库的 fine-grained PAT，权限只需要 `Actions: write` 和 `Metadata: read`。
 
+常驻服务器也可以使用仓库自带的外部触发器：
+
+```bash
+sudo cp deploy/systemd/github-trigger.* /etc/systemd/system/
+sudo systemctl daemon-reload
+sudo systemctl enable --now github-trigger.timer
+```
+
+它会在每天 08:30 检查公网当天报告；若 08:15 的 GitHub schedule 已成功，则跳过，否则自动补触发。
+
 只能发送 HTTP 请求的外部调度器可以直接调用 GitHub API：
 
 ```http

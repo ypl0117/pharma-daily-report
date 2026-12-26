@@ -1,0 +1,10 @@
+[Unit]
+Description=Check GitHub Pages report at 08:30 Asia/Shanghai
+
+[Timer]
+OnCalendar=*-*-* 08:30:00 Asia/Shanghai
+Persistent=true
+Unit=github-trigger.service
+
+[Install]
+WantedBy=timers.target
