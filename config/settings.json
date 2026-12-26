@@ -7,6 +7,9 @@
     "scope": "仅治疗性药物资产及其技术平台，不含医疗器械、IVD 诊断、医药流通、CDMO/CRO、动保农化",
     "max_events": 40
   },
+  "quality": {
+    "min_successful_sources": 1
+  },
   "filters": {
     "deal_terms": [
       "授权", "授權", "许可", "許可", "许可协议", "授權協議", "独家", "獨家",

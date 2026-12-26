@@ -3,6 +3,8 @@ from __future__ import annotations
 import re
 from typing import Any
 
+from pharma_daily.quality import assess_source_quality
+
 
 def validate_report_data(data: dict[str, Any]) -> list[str]:
     errors: list[str] = []
@@ -34,9 +36,13 @@ def validate_report_data(data: dict[str, Any]) -> list[str]:
             if url and url not in reference_urls:
                 errors.append(f"{prefix} 证据未进入来源清单：{url}")
 
-    for index, status in enumerate(data.get("source_status") or [], start=1):
+    source_status = data.get("source_status") or []
+    for index, status in enumerate(source_status, start=1):
         if not status.get("name") or not status.get("kind"):
             errors.append(f"source_status[{index}] 缺少名称或类型")
         if not isinstance(status.get("ok"), bool):
             errors.append(f"source_status[{index}] 缺少布尔状态")
+    quality = data.get("quality") or assess_source_quality(source_status)
+    if quality.get("status") == "failed":
+        errors.append(f"没有成功的采集来源：{quality.get('reason', '未知原因')}")
     return errors

@@ -14,6 +14,7 @@ from pharma_daily.models import (
     Report,
     SourceStatus,
 )
+from pharma_daily.quality import assess_source_quality
 from pharma_daily.text import normalize_text
 from pharma_daily.timeutil import display_window
 
@@ -27,6 +28,7 @@ def build_report(
     source_status: list[SourceStatus],
     config: dict[str, Any],
     extra_notes: list[str] | None = None,
+    quality: dict[str, Any] | None = None,
 ) -> Report:
     filter_config = config["filters"]
     evaluated = [evaluate_document(document, filter_config) for document in documents]
@@ -62,6 +64,11 @@ def build_report(
     notes.append("自动日报覆盖公开披露，对无公告、无通稿的私募合作可能存在遗漏。")
     if not any(source.kind == "ai_search" and not source.notes for source in source_status):
         notes.append("未配置搜索式 AI 时，仅运行固定监管和 RSS 来源。")
+    if quality is None:
+        quality = assess_source_quality(
+            source_status,
+            int(config.get("quality", {}).get("min_successful_sources", 1)),
+        )
 
     return Report(
         report_date=report_date,
@@ -77,6 +84,7 @@ def build_report(
         source_status=source_status,
         rejected=rejected,
         notes=notes,
+        quality=quality,
     )
 
 

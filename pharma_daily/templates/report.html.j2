@@ -296,6 +296,9 @@
 
   <main class="rpt-body">
     <h2>一、执行摘要<span class="badge">自动生成</span>
+      <span class="badge {% if report.quality.status != 'ok' %}red{% endif %}">
+        发布质量 {{ report.quality.status }}
+      </span>
       <span class="badge {% if failed_source_count %}red{% endif %}">
         环节正常 {{ ok_source_count }} / 异常 {{ failed_source_count }}
       </span>

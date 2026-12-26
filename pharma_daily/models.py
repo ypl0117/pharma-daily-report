@@ -150,6 +150,7 @@ class Report:
     source_status: list[SourceStatus]
     rejected: list[RejectedDocument]
     notes: list[str] = field(default_factory=list)
+    quality: dict[str, Any] = field(default_factory=dict)
 
     @property
     def all_sources_ok(self) -> bool:
@@ -170,5 +171,6 @@ class Report:
             "source_status": [item.to_dict() for item in self.source_status],
             "rejected": [item.to_dict() for item in self.rejected],
             "notes": self.notes,
+            "quality": self.quality,
             "all_sources_ok": self.all_sources_ok,
         }

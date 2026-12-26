@@ -75,11 +75,9 @@ class ReportRenderer:
         }
         template = self.environment.get_template("report.html.j2")
         output_html = template.render(**context, index_href="../index.html")
-        latest_html = template.render(**context, index_href="index.html")
         named_path = date_dir / f"医药交易日报-{report.report_date.replace('-', '')}.html"
-        latest_path = self.output_dir / "latest.html"
         named_path.write_text(output_html, encoding="utf-8")
-        latest_path.write_text(latest_html, encoding="utf-8")
+        latest_path = self.refresh_latest()
         self.render_index()
         return {
             "report_json": report_json_path,
@@ -88,10 +86,34 @@ class ReportRenderer:
             "index_html": self.output_dir / "index.html",
         }
 
+    def refresh_latest(self) -> Path:
+        candidates: list[tuple[str, Path]] = []
+        for report_json in self.output_dir.glob("*/report.json"):
+            try:
+                data = json.loads(report_json.read_text(encoding="utf-8"))
+            except (OSError, ValueError):
+                continue
+            report_date = str(data.get("report_date", ""))
+            date_dir = report_json.parent
+            html_path = date_dir / f"医药交易日报-{report_date.replace('-', '')}.html"
+            if report_date and html_path.exists():
+                candidates.append((report_date, html_path))
+        latest_path = self.output_dir / "latest.html"
+        if not candidates:
+            return latest_path
+        _, newest_html = max(candidates, key=lambda item: item[0])
+        content = newest_html.read_text(encoding="utf-8").replace(
+            'href="../index.html"',
+            'href="index.html"',
+        )
+        latest_path.write_text(content, encoding="utf-8")
+        return latest_path
+
     def render_index(self) -> Path:
         self.output_dir.mkdir(parents=True, exist_ok=True)
         reports: list[dict[str, Any]] = []
-        for report_json in sorted(self.output_dir.glob("*/report.json"), reverse=True):
+        report_files = sorted(self.output_dir.glob("*/report.json"), reverse=True)
+        for report_json in report_files:
             try:
                 data = json.loads(report_json.read_text(encoding="utf-8"))
             except (OSError, ValueError):

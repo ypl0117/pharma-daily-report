@@ -11,6 +11,8 @@
 - 正文抽取：对已命中的港交所/巨潮 PDF 读取前 6 页，提取资产代号、金额、适应症和交易阶段。
 - 规则层：治疗性药物范围、明确排除项、繁简归一化、跨来源去重、一手来源优先。
 - 输出：`report.json`、自包含 HTML、`latest.html`、历史 `index.html`。
+- 历史保护：完整站点保存到独立的 `gh-pages-history` 分支，每次运行先恢复再更新，不会因干净检出覆盖旧日报。
+- 发布门槛：所有采集来源失败时整轮失败，不覆盖上一份正常站点；部分来源失败会标记为 `partial`。
 - 稳定性：请求重试、域名限速、响应缓存、来源独立失败、来源健康列表、费用/密钥不落盘。
 
 ## 快速运行
@@ -86,6 +88,32 @@ AI 只承担两个角色：
 
 所有设备访问 `PUBLIC_REPORT_BASE_URL/index.html` 即可查看历史日报。
 
+日报工作流会先把 `gh-pages-history` 分支中的完整站点恢复到 `output/`，生成当天日报后再同步完整站点。`latest.html` 始终指向归档中的最新日期；补跑旧日期不会覆盖或倒退最新入口。
+
+### 定时可靠性
+
+GitHub `schedule` 是尽力调度，可能延迟或漏触发。08:15 的 GitHub 定时任务作为默认入口，重要日期可使用外部 cron、云函数或常驻服务器补触发：
+
+```bash
+GITHUB_TRIGGER_TOKEN=... \
+PUBLIC_REPORT_BASE_URL=https://ypl0117.github.io/pharma-daily-report \
+.venv/bin/python -m pharma_daily trigger-github \
+  --repository ypl0117/pharma-daily-report
+```
+
+该命令先检查公网当天日报；存在则跳过，缺失时才调用 GitHub `workflow_dispatch`。Token 使用仅限该仓库的 fine-grained PAT，权限只需要 `Actions: write` 和 `Metadata: read`。
+
+只能发送 HTTP 请求的外部调度器可以直接调用 GitHub API：
+
+```http
+POST https://api.github.com/repos/ypl0117/pharma-daily-report/actions/workflows/daily.yml/dispatches
+Authorization: Bearer <fine-grained-token>
+Accept: application/vnd.github+json
+Content-Type: application/json
+
+{"ref":"main","inputs":{"report_date":""}}
+```
+
 ### 方案二：VPS + Docker + systemd
 
 ```bash
@@ -135,6 +163,7 @@ REPORT_DOMAIN=report.example.com caddy run --config deploy/Caddyfile
 
 - `report`：标题、时区、结算时间和范围说明。
 - `filters`：交易词、资产词、排除词、泛化合作词和一手来源类型。
+- `quality.min_successful_sources`：至少需要多少个采集来源成功才允许发布。
 - `sources.hkex`：标题查询词、语言和行数。
 - `sources.cninfo`：市场列、公告关键词和分页大小。
 - `sources.sec`：表单类型和全文查询词。

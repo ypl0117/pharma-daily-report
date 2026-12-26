@@ -119,3 +119,34 @@
 | 目标是什么？ | 生成可稳定跨设备使用的自动医药交易日报程序 |
 | 我学到了什么？ | 公开部署需同时处理 Git 历史、SEC User-Agent 和跨设备视口 |
 | 我做了什么？ | 见上方记录 |
+
+## 会话：2026-12-26
+
+### 阶段 7：生产发布语义修复
+- **状态：** in_progress
+- 执行的操作：
+  - 增加 `gh-pages-history` 历史分支恢复与持久化。
+  - 增加基于归档最大日期的 `latest.html` 刷新。
+  - 增加采集来源质量模型和全失败发布门槛。
+  - 增加外部定时检查与 `workflow_dispatch` 补触发命令。
+  - 增加干净检出、跨日归档、反向补跑和全来源失败测试。
+- 创建/修改的文件：
+  - `pharma_daily/site_history.py`
+  - `pharma_daily/quality.py`
+  - `pharma_daily/trigger.py`
+  - `pharma_daily/rendering.py`
+  - `pharma_daily/pipeline.py`
+  - `.github/workflows/daily.yml`
+  - `tests/test_site_history.py`
+  - `tests/test_quality.py`
+  - `tests/test_trigger.py`
+
+## 测试结果
+| 测试 | 输入 | 预期结果 | 实际结果 | 状态 |
+|------|------|---------|---------|------|
+| 全量测试 | `pytest` | 全部通过 | 30 passed | passed |
+| 历史分支干净检出 | 本地 bare Git + 连续两天 | 两天报告共存 | 通过 | passed |
+| 反向补跑 | 已有 12-26 后补跑 12-25 | latest 仍为 12-26 | 通过 | passed |
+| 全来源失败 | 所有采集器失败 | 抛错且旧报告不变 | 通过 | passed |
+| 质量状态 | 成功/部分/全失败/offline fixture | 正确分类 | 通过 | passed |
+| 外部触发请求 | 模拟 workflow_dispatch | POST 路径、Token 和 payload 正确 | 通过 | passed |

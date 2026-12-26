@@ -1,12 +1,21 @@
 from __future__ import annotations
 
 import argparse
+import os
 import sys
+from datetime import datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 from pharma_daily.config import load_config
 from pharma_daily.pipeline import run_pipeline
 from pharma_daily.scheduler import run_daemon
+from pharma_daily.site_history import restore_site_history
+from pharma_daily.trigger import (
+    GitHubTriggerError,
+    report_is_published,
+    trigger_workflow,
+)
 
 
 def build_parser() -> argparse.ArgumentParser:
@@ -49,6 +58,40 @@ def build_parser() -> argparse.ArgumentParser:
         action="store_true",
         help="启动时先立即生成一期，再进入每日定时",
     )
+
+    restore_parser = subparsers.add_parser(
+        "restore-history",
+        help="从 Git 历史分支恢复已发布站点",
+    )
+    restore_parser.add_argument("--branch", default="gh-pages-history")
+    restore_parser.add_argument("--remote", default="origin")
+    restore_parser.add_argument("--output", default="output")
+    restore_parser.add_argument("--repo", default=".")
+
+    trigger_parser = subparsers.add_parser(
+        "trigger-github",
+        help="从外部定时器检查并触发 GitHub 日报工作流",
+    )
+    trigger_parser.add_argument(
+        "--repository",
+        default=os.environ.get("GITHUB_TRIGGER_REPOSITORY", ""),
+    )
+    trigger_parser.add_argument(
+        "--token-env",
+        default="GITHUB_TRIGGER_TOKEN",
+    )
+    trigger_parser.add_argument("--workflow", default="daily.yml")
+    trigger_parser.add_argument("--ref", default="main")
+    trigger_parser.add_argument("--date", default="")
+    trigger_parser.add_argument(
+        "--public-base-url",
+        default=os.environ.get("PUBLIC_REPORT_BASE_URL", ""),
+    )
+    trigger_parser.add_argument(
+        "--force",
+        action="store_true",
+        help="即使公网已有当天日报也再次触发",
+    )
     return parser
 
 
@@ -59,6 +102,8 @@ def main(argv: list[str] | None = None) -> int:
         "validate-config",
         "serve",
         "daemon",
+        "restore-history",
+        "trigger-github",
     }:
         args_list.insert(0, "run")
     elif not args_list:
@@ -101,6 +146,52 @@ def main(argv: list[str] | None = None) -> int:
             print("调度器已停止")
         return 0
 
+    if args.command == "restore-history":
+        restored = restore_site_history(
+            Path(args.output),
+            branch=args.branch,
+            remote=args.remote,
+            repo_dir=Path(args.repo),
+        )
+        if restored:
+            print(f"已从 {args.branch} 恢复历史站点")
+        else:
+            print(f"历史分支 {args.branch} 尚不存在，按首次发布继续")
+        return 0
+
+    if args.command == "trigger-github":
+        report_date = args.date or datetime.now(ZoneInfo("Asia/Shanghai")).date().isoformat()
+        if (
+            args.public_base_url
+            and not args.force
+            and report_is_published(args.public_base_url, report_date)
+        ):
+            print(f"{report_date} 日报已发布，无需补触发")
+            return 0
+        if not args.repository:
+            print(
+                "缺少 GitHub 仓库：请设置 GITHUB_TRIGGER_REPOSITORY 或传入 --repository",
+                file=sys.stderr,
+            )
+            return 2
+        token = os.environ.get(args.token_env, "")
+        if not token:
+            print(f"缺少触发令牌环境变量：{args.token_env}", file=sys.stderr)
+            return 2
+        try:
+            trigger_workflow(
+                args.repository,
+                token,
+                workflow=args.workflow,
+                ref=args.ref,
+                report_date=report_date,
+            )
+        except GitHubTriggerError as exc:
+            print(str(exc), file=sys.stderr)
+            return 1
+        print(f"已触发 {args.repository} 的 {report_date} 日报工作流")
+        return 0
+
     result = run_pipeline(
         report_date_value=getattr(args, "date", None),
         config_path=getattr(args, "config", None),
@@ -116,6 +207,7 @@ def main(argv: list[str] | None = None) -> int:
     print(f"站点：{result.index_html}")
     print(f"入选交易：{result.event_count}")
     print(f"来源异常：{result.source_failures}")
+    print(f"发布质量：{result.quality_status}")
     print(f"通知：{result.notification}")
     if getattr(args, "strict", False) and (
         result.source_failures > 0 or result.event_count == 0

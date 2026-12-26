@@ -23,6 +23,7 @@ from pharma_daily.enrichment import enrich_pdf_documents
 from pharma_daily.http import HttpClient
 from pharma_daily.models import ConnectorResult, Document, SourceStatus
 from pharma_daily.notify import send_notification
+from pharma_daily.quality import require_publish_quality
 from pharma_daily.rendering import ReportRenderer
 from pharma_daily.timeutil import parse_report_date, report_window
 from pharma_daily.validation import validate_report_data
@@ -38,6 +39,7 @@ class RunResult:
     raw_documents: Path
     event_count: int
     source_failures: int
+    quality_status: str
     notification: str
 
 
@@ -120,6 +122,33 @@ def run_pipeline(
             )
         )
 
+    run_dir = paths["data"] / "runs" / report_date.isoformat()
+    run_dir.mkdir(parents=True, exist_ok=True)
+    raw_documents = run_dir / "documents.json"
+    raw_documents.write_text(
+        json.dumps(
+            [document.to_dict() for document in documents],
+            ensure_ascii=False,
+            indent=2,
+        ),
+        encoding="utf-8",
+    )
+    source_status_path = run_dir / "source-status.json"
+    source_status_path.write_text(
+        json.dumps(
+            [status.to_dict() for status in source_status],
+            ensure_ascii=False,
+            indent=2,
+        ),
+        encoding="utf-8",
+    )
+    quality = require_publish_quality(
+        source_status,
+        minimum_successful_sources=int(
+            config.get("quality", {}).get("min_successful_sources", 1)
+        ),
+    )
+
     extra_notes: list[str] = []
     if offline:
         extra_notes.append("本次为离线回放，不代表实时公开信息。")
@@ -131,17 +160,15 @@ def run_pipeline(
         source_status=source_status,
         config=config,
         extra_notes=extra_notes,
+        quality=quality,
     )
     validation_errors = validate_report_data(report.to_dict())
     if validation_errors:
         raise ValueError("日报校验失败：" + "; ".join(validation_errors))
 
-    run_dir = paths["data"] / "runs" / report_date.isoformat()
-    run_dir.mkdir(parents=True, exist_ok=True)
-    raw_documents = run_dir / "documents.json"
-    raw_documents.write_text(
+    source_status_path.write_text(
         json.dumps(
-            [document.to_dict() for document in documents],
+            [status.to_dict() for status in report.source_status],
             ensure_ascii=False,
             indent=2,
         ),
@@ -166,6 +193,7 @@ def run_pipeline(
         raw_documents=raw_documents,
         event_count=len(report.events),
         source_failures=sum(1 for item in report.source_status if not item.ok),
+        quality_status=str(report.quality.get("status", "unknown")),
         notification=notification,
     )
 
