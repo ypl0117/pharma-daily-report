@@ -145,6 +145,7 @@
   - `51876846390`：恢复 2026-12-25，再生成 2026-12-26；分支和公网均保留两天。
   - 公网 `latest.html` 为 2026-12-26，`report.json` 质量状态为 `ok`。
   - 外部补触发检查在已有当天报告时正确返回“无需补触发”。
+  - 增加 08:30 systemd 外部触发器配置；公网已有当天报告时跳过，缺失时补触发。
 
 ## 测试结果
 | 测试 | 输入 | 预期结果 | 实际结果 | 状态 |
@@ -156,3 +157,4 @@
 | 质量状态 | 成功/部分/全失败/offline fixture | 正确分类 | 通过 | passed |
 | 外部触发请求 | 模拟 workflow_dispatch | POST 路径、Token 和 payload 正确 | 通过 | passed |
 | GitHub 实际历史恢复 | 两次 workflow_dispatch | 25、26 两天共存且 latest=26 | 公网与分支均验证通过 | passed |
+| 外部触发器配置提交 CI | `d398c95` | 测试通过 | CI success | passed |
