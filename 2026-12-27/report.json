@@ -1,0 +1,230 @@
+{
+  "report_date": "2026-12-27",
+  "title": "医药交易日报",
+  "window_start": "2026-12-25T23:50:00Z",
+  "window_end": "2026-12-26T23:50:00Z",
+  "generated_at": "2026-12-27T05:54:43.651013Z",
+  "scope": "仅治疗性药物资产及其技术平台，不含医疗器械、IVD 诊断、医药流通、CDMO/CRO、动保农化",
+  "summary": "本期完成 4 个来源巡检，编入 0 条医药交易记录，汇总来源 0 条，来源异常 0 个。未发现记录不等于公开市场完全没有交易，应结合来源异常和覆盖边界阅读。",
+  "kpis": [
+    {
+      "value": 0,
+      "label": "窗口内交易总数",
+      "detail": "confirmed 0 · reported 0",
+      "hot": false
+    },
+    {
+      "value": 0,
+      "label": "国内交易",
+      "detail": "本期无入选记录",
+      "hot": false
+    },
+    {
+      "value": 0,
+      "label": "国外交易",
+      "detail": "本期无入选记录",
+      "hot": false
+    },
+    {
+      "value": 0,
+      "label": "收并购",
+      "detail": "本期无入选记录",
+      "hot": false
+    },
+    {
+      "value": 0,
+      "label": "融资",
+      "detail": "本期无入选记录",
+      "hot": false
+    }
+  ],
+  "events": [],
+  "references": [],
+  "source_status": [
+    {
+      "name": "香港交易所披露易",
+      "kind": "hkex",
+      "ok": true,
+      "fetched": 0,
+      "matched": 0,
+      "requests": 9,
+      "duration_ms": 24800,
+      "error": "",
+      "notes": []
+    },
+    {
+      "name": "巨潮资讯",
+      "kind": "cninfo",
+      "ok": true,
+      "fetched": 0,
+      "matched": 0,
+      "requests": 16,
+      "duration_ms": 20743,
+      "error": "",
+      "notes": []
+    },
+    {
+      "name": "SEC EDGAR",
+      "kind": "sec",
+      "ok": true,
+      "fetched": 0,
+      "matched": 0,
+      "requests": 4,
+      "duration_ms": 4843,
+      "error": "",
+      "notes": [
+        "SEC 全文检索只提供文件日期，精确披露时间以最终公告页为准"
+      ]
+    },
+    {
+      "name": "PR Newswire",
+      "kind": "pr_newswire",
+      "ok": true,
+      "fetched": 13,
+      "matched": 0,
+      "requests": 1,
+      "duration_ms": 92,
+      "error": "",
+      "notes": []
+    },
+    {
+      "name": "PDF 正文抽取",
+      "kind": "pdf_enrich",
+      "ok": true,
+      "fetched": 0,
+      "matched": 0,
+      "requests": 0,
+      "duration_ms": 0,
+      "error": "",
+      "notes": [
+        "未发现需要抽取的候选 PDF"
+      ]
+    },
+    {
+      "name": "搜索式 AI",
+      "kind": "ai_search",
+      "ok": true,
+      "fetched": 0,
+      "matched": 0,
+      "requests": 0,
+      "duration_ms": 0,
+      "error": "",
+      "notes": [
+        "未配置 API 或本次运行已跳过"
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "title": "SK hynix Completes Development and Begins Mass Production of 'HBM4E'",
+      "url": "https://www.prnewswire.com/news-releases/sk-hynix-completes-development-and-begins-mass-production-of-hbm4e-302975041.html",
+      "source_name": "PR Newswire",
+      "reason": "未发现交易或合作关键词",
+      "published_at": "2026-12-26T23:31:00Z"
+    },
+    {
+      "title": "SRXH Investors Have Opportunity to Lead SRX Global Inc. f/k/a SRx Health Solutions, Inc. Securities Lawsuit",
+      "url": "https://www.prnewswire.com/news-releases/srxh-investors-have-opportunity-to-lead-srx-global-inc-fka-srx-health-solutions-inc-securities-lawsuit-302974654.html",
+      "source_name": "PR Newswire",
+      "reason": "未发现交易或合作关键词",
+      "published_at": "2026-12-26T23:13:00Z"
+    },
+    {
+      "title": "CVRX Deadline: CVRX Investors Have Opportunity to Lead CVRx, Inc. Securities Fraud Lawsuit",
+      "url": "https://www.prnewswire.com/news-releases/cvrx-deadline-cvrx-investors-have-opportunity-to-lead-cvrx-inc-securities-fraud-lawsuit-302974650.html",
+      "source_name": "PR Newswire",
+      "reason": "未发现交易或合作关键词",
+      "published_at": "2026-12-26T22:52:00Z"
+    },
+    {
+      "title": "Rosen Law Firm Encourages SK hynix Inc. Investors to Inquire About Securities Class Action Investigation - SKHY",
+      "url": "https://www.prnewswire.com/news-releases/rosen-law-firm-encourages-sk-hynix-inc-investors-to-inquire-about-securities-class-action-investigation---skhy-302974648.html",
+      "source_name": "PR Newswire",
+      "reason": "未发现交易或合作关键词",
+      "published_at": "2026-12-26T21:45:00Z"
+    },
+    {
+      "title": "TENX Deadline: TENX Investors Have Opportunity to Lead Tenax Therapeutics, Inc. Securities Fraud Lawsuit",
+      "url": "https://www.prnewswire.com/news-releases/tenx-deadline-tenx-investors-have-opportunity-to-lead-tenax-therapeutics-inc-securities-fraud-lawsuit-302974578.html",
+      "source_name": "PR Newswire",
+      "reason": "未发现交易或合作关键词",
+      "published_at": "2026-12-26T21:33:00Z"
+    },
+    {
+      "title": "100 Days Until the Salt Lake Temple Celebration Begins",
+      "url": "https://www.prnewswire.com/news-releases/100-days-until-the-salt-lake-temple-celebration-begins-302975040.html",
+      "source_name": "PR Newswire",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-26T21:26:00Z"
+    },
+    {
+      "title": "GAC obtiene reconocimiento a nivel mundial",
+      "url": "https://www.prnewswire.com/news-releases/gac-obtiene-reconocimiento-a-nivel-mundial-302975039.html",
+      "source_name": "PR Newswire",
+      "reason": "未发现交易或合作关键词",
+      "published_at": "2026-12-26T16:19:00Z"
+    },
+    {
+      "title": "Jeep® Brand Launches 'Jeep 4x4 Around and Find Out' Marketing Campaign",
+      "url": "https://www.prnewswire.com/news-releases/jeep-brand-launches-jeep-4x4-around-and-find-out-marketing-campaign-302974615.html",
+      "source_name": "PR Newswire",
+      "reason": "未发现交易或合作关键词",
+      "published_at": "2026-12-26T16:00:00Z"
+    },
+    {
+      "title": "ABR Deadline: ABR Investors Have Opportunity to Lead Arbor Realty Trust, Inc. Securities Fraud Lawsuit",
+      "url": "https://www.prnewswire.com/news-releases/abr-deadline-abr-investors-have-opportunity-to-lead-arbor-realty-trust-inc-securities-fraud-lawsuit-302974655.html",
+      "source_name": "PR Newswire",
+      "reason": "未发现交易或合作关键词",
+      "published_at": "2026-12-26T15:27:00Z"
+    },
+    {
+      "title": "GOOGL, GOOG, GOOGM, GOOGN Investors Have Opportunity to Lead Alphabet Inc. Securities Lawsuit",
+      "url": "https://www.prnewswire.com/news-releases/googl-goog-googm-googn-investors-have-opportunity-to-lead-alphabet-inc-securities-lawsuit-302974660.html",
+      "source_name": "PR Newswire",
+      "reason": "未发现交易或合作关键词",
+      "published_at": "2026-12-26T15:01:00Z"
+    },
+    {
+      "title": "MDLN Investors Have Opportunity to Lead Medline Inc. Securities Fraud Lawsuit",
+      "url": "https://www.prnewswire.com/news-releases/mdln-investors-have-opportunity-to-lead-medline-inc-securities-fraud-lawsuit-302972532.html",
+      "source_name": "PR Newswire",
+      "reason": "未发现交易或合作关键词",
+      "published_at": "2026-12-26T14:53:00Z"
+    },
+    {
+      "title": "Build-A-Bear Deadline: BBW Investors Have Opportunity to Lead Build-A-Bear Workshop, Inc. Securities Fraud Lawsuit First Filed by The Rosen Law Firm",
+      "url": "https://www.prnewswire.com/news-releases/build-a-bear-deadline-bbw-investors-have-opportunity-to-lead-build-a-bear-workshop-inc-securities-fraud-lawsuit-first-filed-by-the-rosen-law-firm-302972520.html",
+      "source_name": "PR Newswire",
+      "reason": "未发现交易或合作关键词",
+      "published_at": "2026-12-26T14:40:00Z"
+    },
+    {
+      "title": "MNTK Investors Have Opportunity to Lead Montauk Renewables, Inc. Securities Fraud Lawsuit",
+      "url": "https://www.prnewswire.com/news-releases/mntk-investors-have-opportunity-to-lead-montauk-renewables-inc-securities-fraud-lawsuit-302972518.html",
+      "source_name": "PR Newswire",
+      "reason": "未发现交易或合作关键词",
+      "published_at": "2026-12-26T14:30:00Z"
+    }
+  ],
+  "notes": [
+    "自动日报覆盖公开披露，对无公告、无通稿的私募合作可能存在遗漏。",
+    "未配置搜索式 AI 时，仅运行固定监管和 RSS 来源。"
+  ],
+  "quality": {
+    "status": "ok",
+    "reason": "全部已启用采集来源成功",
+    "attempted_sources": 4,
+    "successful_sources": 4,
+    "failed_sources": 0,
+    "minimum_successful_sources": 1,
+    "successful_names": [
+      "香港交易所披露易",
+      "巨潮资讯",
+      "SEC EDGAR",
+      "PR Newswire"
+    ],
+    "failed_names": []
+  },
+  "all_sources_ok": true
+}
