@@ -1,0 +1,483 @@
+{
+  "report_date": "2026-12-28",
+  "title": "医药交易日报",
+  "window_start": "2026-12-26T23:50:00Z",
+  "window_end": "2026-12-27T23:50:00Z",
+  "generated_at": "2026-12-28T06:49:18.405622Z",
+  "scope": "仅治疗性药物资产及其技术平台，不含医疗器械、IVD 诊断、医药流通、CDMO/CRO、动保农化",
+  "summary": "本期共编入 2 条医药交易记录，其中 国内交易 2 条；confirmed 2 条、reported 0 条。已巡检 4 个来源，汇总证据 2 条，来源异常 0 个。",
+  "kpis": [
+    {
+      "value": 2,
+      "label": "窗口内交易总数",
+      "detail": "confirmed 2 · reported 0",
+      "hot": true
+    },
+    {
+      "value": 2,
+      "label": "国内交易",
+      "detail": "DISCLOSEABLE TRANSACTION - ENTERING INTO THE COLLABORATION AGREEMENT A · 須予披露交易 - 與益方生物訂立合作協議及許可協議：公告及通告 - [須予披露的交易]",
+      "hot": true
+    },
+    {
+      "value": 0,
+      "label": "国外交易",
+      "detail": "本期无入选记录",
+      "hot": false
+    },
+    {
+      "value": 0,
+      "label": "收并购",
+      "detail": "本期无入选记录",
+      "hot": false
+    },
+    {
+      "value": 0,
+      "label": "融资",
+      "detail": "本期无入选记录",
+      "hot": false
+    }
+  ],
+  "events": [
+    {
+      "event_id": "160ef7e9a63e7041",
+      "category": "国内交易",
+      "announcement_at": "2026-12-27T10:02:00Z",
+      "licensor": "SIMCERE PHARMA",
+      "licensee": "未识别",
+      "transaction": "DISCLOSEABLE TRANSACTION - ENTERING INTO THE COLLABORATION AGREEMENT AND THE LICENSE AGREEMENT WITH INVENTISBIO：Announcements and Notices - [Discloseable Transaction]",
+      "asset": "RMB250",
+      "indication": "待核验",
+      "amount": "首付：RMB250；首付：RMB585；首付：RMB660",
+      "region_stage": "待核验",
+      "notes": "自动候选；请打开来源核验完整条款。",
+      "status": "confirmed",
+      "score": 36,
+      "source_urls": [
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700007.pdf"
+      ],
+      "evidence": [
+        {
+          "source_name": "香港交易所披露易",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700007.pdf",
+          "title": "DISCLOSEABLE TRANSACTION - ENTERING INTO THE COLLABORATION AGREEMENT AND THE LICENSE AGREEMENT WITH INVENTISBIO",
+          "quote": "THE LICENSE AGREEMENT WITH INVENTISBIO",
+          "published_at": "2026-12-27T10:02:00Z"
+        }
+      ],
+      "source_kinds": [
+        "hkex"
+      ],
+      "reject_reason": ""
+    },
+    {
+      "event_id": "6d912d3bcddcd2fa",
+      "category": "国内交易",
+      "announcement_at": "2026-12-27T10:02:00Z",
+      "licensor": "先聲藥業",
+      "licensee": "益方生物",
+      "transaction": "須予披露交易 - 與益方生物訂立合作協議及許可協議：公告及通告 - [須予披露的交易]",
+      "asset": "待核验",
+      "indication": "待核验",
+      "amount": "未披露",
+      "region_stage": "待核验",
+      "notes": "自动候选；请打开来源核验完整条款。",
+      "status": "confirmed",
+      "score": 33,
+      "source_urls": [
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700008_c.pdf"
+      ],
+      "evidence": [
+        {
+          "source_name": "香港交易所披露易",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700008_c.pdf",
+          "title": "須予披露交易 - 與益方生物訂立合作協議及許可協議",
+          "quote": "࠰ಥʹ׸ʿഐၑהϞࠢʮ̡ʿ࠰ಥᑌΥʹה׸Ϟࠢʮ̡࿁͉ʮѓٙʫ࢙฿ʔࠋ பd࿁Չ๟ᆽא׌ҁ዆׌͵ʔ೯ڌ΂Оᑊ׼dԨ׼ᆽڌͪd฿ʔ࿁Ϊ͉ʮѓΌ௅ א΂О௅ʱʫ࢙Ͼପ͛אΪ࠿፠༈ഃʫ࢙Ͼˏٙߧ΂Оฦ̰וዄ΂Оப΂f Simcere Pharmaceutical Group Limited ΋ᑊᖹุණྠϞࠢʮ̡ ࠰׵ಥൗ̅ϓͭٙϞࠢʮ̡ ٰ΅˾໮j 2096 ඲ʚמᚣʹ׸ ၾू˙͛ࠈيͭΥЪ՘ᙄʿ஢̙՘ᙄ ࠈͭΥЪ՘ᙄʿ஢̙՘ᙄ ໨ԫึ್ؚ܁бd׵ 2026 ϋ12˜25˚d(i) ͉ʮ̡ٙගટΌ༟ڝ᙮ʮ̡Ϫᘽ΋ᑊ Ъމ஗஢̙˙ Aၾू˙͛يЪމ஢̙˙ࠈͭΥЪ՘ᙄdኽϤd஗஢̙˙ Aʊᐏ ஢…",
+          "published_at": "2026-12-27T10:02:00Z"
+        }
+      ],
+      "source_kinds": [
+        "hkex"
+      ],
+      "reject_reason": ""
+    }
+  ],
+  "references": [
+    {
+      "source_name": "香港交易所披露易",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700007.pdf",
+      "title": "DISCLOSEABLE TRANSACTION - ENTERING INTO THE COLLABORATION AGREEMENT AND THE LICENSE AGREEMENT WITH INVENTISBIO",
+      "quote": "THE LICENSE AGREEMENT WITH INVENTISBIO",
+      "published_at": "2026-12-27T10:02:00Z"
+    },
+    {
+      "source_name": "香港交易所披露易",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700008_c.pdf",
+      "title": "須予披露交易 - 與益方生物訂立合作協議及許可協議",
+      "quote": "࠰ಥʹ׸ʿഐၑהϞࠢʮ̡ʿ࠰ಥᑌΥʹה׸Ϟࠢʮ̡࿁͉ʮѓٙʫ࢙฿ʔࠋ பd࿁Չ๟ᆽא׌ҁ዆׌͵ʔ೯ڌ΂Оᑊ׼dԨ׼ᆽڌͪd฿ʔ࿁Ϊ͉ʮѓΌ௅ א΂О௅ʱʫ࢙Ͼପ͛אΪ࠿፠༈ഃʫ࢙Ͼˏٙߧ΂Оฦ̰וዄ΂Оப΂f Simcere Pharmaceutical Group Limited ΋ᑊᖹุණྠϞࠢʮ̡ ࠰׵ಥൗ̅ϓͭٙϞࠢʮ̡ ٰ΅˾໮j 2096 ඲ʚמᚣʹ׸ ၾू˙͛ࠈيͭΥЪ՘ᙄʿ஢̙՘ᙄ ࠈͭΥЪ՘ᙄʿ஢̙՘ᙄ ໨ԫึ್ؚ܁бd׵ 2026 ϋ12˜25˚d(i) ͉ʮ̡ٙගટΌ༟ڝ᙮ʮ̡Ϫᘽ΋ᑊ Ъމ஗஢̙˙ Aၾू˙͛يЪމ஢̙˙ࠈͭΥЪ՘ᙄdኽϤd஗஢̙˙ Aʊᐏ ஢…",
+      "published_at": "2026-12-27T10:02:00Z"
+    }
+  ],
+  "source_status": [
+    {
+      "name": "香港交易所披露易",
+      "kind": "hkex",
+      "ok": true,
+      "fetched": 13,
+      "matched": 2,
+      "requests": 9,
+      "duration_ms": 25077,
+      "error": "",
+      "notes": []
+    },
+    {
+      "name": "巨潮资讯",
+      "kind": "cninfo",
+      "ok": true,
+      "fetched": 14,
+      "matched": 0,
+      "requests": 16,
+      "duration_ms": 18574,
+      "error": "",
+      "notes": []
+    },
+    {
+      "name": "SEC EDGAR",
+      "kind": "sec",
+      "ok": true,
+      "fetched": 0,
+      "matched": 0,
+      "requests": 4,
+      "duration_ms": 5097,
+      "error": "",
+      "notes": [
+        "SEC 全文检索只提供文件日期，精确披露时间以最终公告页为准"
+      ]
+    },
+    {
+      "name": "PR Newswire",
+      "kind": "pr_newswire",
+      "ok": true,
+      "fetched": 14,
+      "matched": 0,
+      "requests": 1,
+      "duration_ms": 44,
+      "error": "",
+      "notes": []
+    },
+    {
+      "name": "PDF 正文抽取",
+      "kind": "pdf_enrich",
+      "ok": true,
+      "fetched": 2,
+      "matched": 2,
+      "requests": 2,
+      "duration_ms": 1945,
+      "error": "",
+      "notes": [
+        "仅用于已经命中交易关键词的一手公告 PDF；最多读取前 6 页"
+      ]
+    },
+    {
+      "name": "搜索式 AI",
+      "kind": "ai_search",
+      "ok": true,
+      "fetched": 0,
+      "matched": 0,
+      "requests": 0,
+      "duration_ms": 0,
+      "error": "",
+      "notes": [
+        "未配置 API 或本次运行已跳过"
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "title": "須予披露交易 與神州細胞工程訂立的授權許可協議",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1228/2026122800050_c.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-27T23:30:00Z"
+    },
+    {
+      "title": "有關須予披露的交易及關連交易 - 換股吸收合併鎮洋發展及根據特別授權發行A股的進展",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700108_c.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-27T10:26:00Z"
+    },
+    {
+      "title": "聯席公司秘書、授權代表及法律程序文件代理人變更",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700054_c.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-27T10:18:00Z"
+    },
+    {
+      "title": "根據特別授權建議發行B類普通股及非上市認股權證；及自願禁售承諾",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700038_c.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-27T10:13:00Z"
+    },
+    {
+      "title": "自願公告 - 收購項目公司之股權",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1228/2026122800040_c.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-27T22:45:00Z"
+    },
+    {
+      "title": "關連交易 收購物業",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700012_c.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-27T10:03:00Z"
+    },
+    {
+      "title": "自願公告 訂立戰略合作框架協議",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700022_c.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-27T10:08:00Z"
+    },
+    {
+      "title": "DISCLOSEABLE TRANSACTION LICENSE AGREEMENT WITH SCT",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1228/2026122800049.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-27T23:30:00Z"
+    },
+    {
+      "title": "VOLUNTARY ANNOUNCEMENT - ACQUISITION OF EQUITY INTERESTS IN PROJECT COMPANY",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1228/2026122800039.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-27T22:45:00Z"
+    },
+    {
+      "title": "ANNOUNCEMENT IN RELATION TO THE CANCELLATION OF THE PROPOSED ISSUANCE OF THE THIRD TRANCHE OF DOMESTIC MEDIUM-TERM NOTES (MERGERS AND ACQUISITIONS) FOR YEAR 2026 IN THE PRC BY CHINA UNIVERSAL LEASING CO., LTD., A WHOLLY-OWNED SUBSIDIARY OF THE COMPANY",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700117.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-27T10:34:00Z"
+    },
+    {
+      "title": "CONNECTED TRANSACTION ACQUISITION OF THE PROPERTY",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700011.pdf",
+      "source_name": "香港交易所披露易",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-27T10:03:00Z"
+    },
+    {
+      "title": "神州细胞关于控股子公司与云顶新耀签署授权许可协议的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-28/1225748014.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-27T16:00:00Z"
+    },
+    {
+      "title": "北京博星证券投资顾问有限公司关于广州昕图企业发展有限公司要约收购荣丰控股集团股份有限公司之财务顾问报告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-28/1225747209.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-27T16:00:00Z"
+    },
+    {
+      "title": "上海市锦天城（深圳）律师事务所关于《荣丰控股集团股份有限公司要约收购报告书》之法律意见书",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-28/1225747208.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-27T16:00:00Z"
+    },
+    {
+      "title": "荣丰控股集团股份有限公司要约收购报告书",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-28/1225747207.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-27T16:00:00Z"
+    },
+    {
+      "title": "荣丰控股集团关于广州昕图企业发展有限公司要约收购公司股份的申报公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-28/1225747206.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-27T16:00:00Z"
+    },
+    {
+      "title": "荣丰控股集团关于收到要约收购报告书的提示性公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-28/1225747205.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-27T16:00:00Z"
+    },
+    {
+      "title": "泰和泰（武汉）律师事务所关于《湖北和远气体股份有限公司收购报告书》的法律意见书",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-28/1225746115.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-27T16:00:00Z"
+    },
+    {
+      "title": "湖北和远气体股份有限公司收购报告书",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-28/1225746114.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-27T16:00:00Z"
+    },
+    {
+      "title": "关于收到要约收购报告书摘要的提示性公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-28/1225746045.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-27T16:00:00Z"
+    },
+    {
+      "title": "要约收购报告书摘要",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-28/1225746044.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-27T16:00:00Z"
+    },
+    {
+      "title": "关于现金收购江阴天力控股权重大资产重组的进展公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-28/1225745123.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-27T16:00:00Z"
+    },
+    {
+      "title": "益方生物关于签订诺美昔替尼（D-2570）商业权益合作协议等协议的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-28/1225747912.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-27T16:00:00Z"
+    },
+    {
+      "title": "关于与关联方共同投资暨关联交易及签订《战略合作协议》的进展公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-28/1225747887.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-27T16:00:00Z"
+    },
+    {
+      "title": "泰和泰（武汉）律师事务所关于湖北和远气体向特定对象发行股票认购对象免于发出要约事宜法律意见书",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-28/1225746116.PDF",
+      "source_name": "巨潮资讯",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2026-12-27T16:00:00Z"
+    },
+    {
+      "title": "Threat Actors Inject Card Skimmer into InsiderData360 Service, Says Source Defense",
+      "url": "https://www.prnewswire.com/news-releases/threat-actors-inject-card-skimmer-into-insiderdata360-service-says-source-defense-302975049.html",
+      "source_name": "PR Newswire",
+      "reason": "未发现交易或合作关键词",
+      "published_at": "2026-12-27T18:27:00Z"
+    },
+    {
+      "title": "SMR Deadline: SMR Investors with Losses in Excess of $100K Have Opportunity to Lead NuScale Power Corporation Securities Fraud Lawsuit",
+      "url": "https://www.prnewswire.com/news-releases/smr-deadline-smr-investors-with-losses-in-excess-of-100k-have-opportunity-to-lead-nuscale-power-corporation-securities-fraud-lawsuit-302972519.html",
+      "source_name": "PR Newswire",
+      "reason": "未发现交易或合作关键词",
+      "published_at": "2026-12-27T13:44:00Z"
+    },
+    {
+      "title": "EG INVESTOR DEADLINE TOMORROW: Everest Group, Ltd. Investors with Substantial Losses May Seek to Lead Class Action Lawsuit",
+      "url": "https://www.prnewswire.com/news-releases/eg-investor-deadline-tomorrow-everest-group-ltd-investors-with-substantial-losses-may-seek-to-lead-class-action-lawsuit-302974581.html",
+      "source_name": "PR Newswire",
+      "reason": "未发现交易或合作关键词",
+      "published_at": "2026-12-27T13:00:00Z"
+    },
+    {
+      "title": "MNTN, Inc. Deadline: MNTN Investors with Losses in Excess of $100K Have Opportunity to Lead MNTN, Inc. Securities Fraud Lawsuit Filed by The Rosen Law Firm",
+      "url": "https://www.prnewswire.com/news-releases/mntn-inc-deadline-mntn-investors-with-losses-in-excess-of-100k-have-opportunity-to-lead-mntn-inc-securities-fraud-lawsuit-filed-by-the-rosen-law-firm-302972516.html",
+      "source_name": "PR Newswire",
+      "reason": "未发现交易或合作关键词",
+      "published_at": "2026-12-27T11:47:00Z"
+    },
+    {
+      "title": "Cerebras Systems Inc. (NASDAQ: CBRS) IPO Investors: Class Action Lawsuit Filed - Lead Plaintiff Deadline February 22, 2027 - Contact Bronstein, Gewirtz & Grossman",
+      "url": "https://www.prnewswire.com/news-releases/cerebras-systems-inc-nasdaq-cbrs-ipo-investors-class-action-lawsuit-filed--lead-plaintiff-deadline-february-22-2027--contact-bronstein-gewirtz--grossman-302975011.html",
+      "source_name": "PR Newswire",
+      "reason": "未发现交易或合作关键词",
+      "published_at": "2026-12-27T11:45:00Z"
+    },
+    {
+      "title": "Cerebras Systems Inc. (NASDAQ: CBRS) IPO Investors: Class Action Lawsuit Filed - Lead Plaintiff Deadline February 22, 2027 - Contact Bronstein, Gewirtz & Grossman",
+      "url": "https://www.prnewswire.com/news-releases/cerebras-systems-inc-nasdaq-cbrs-ipo-investors-class-action-lawsuit-filed--lead-plaintiff-deadline-february-22-2027--contact-bronstein-gewirtz--grossman-302975009.html",
+      "source_name": "PR Newswire",
+      "reason": "未发现交易或合作关键词",
+      "published_at": "2026-12-27T11:45:00Z"
+    },
+    {
+      "title": "Huaan Securities Co-Hosts Automotive Conference: Building Industry Expertise to Advance Its Investment Banking Ambitions",
+      "url": "https://www.prnewswire.com/news-releases/huaan-securities-co-hosts-automotive-conference-building-industry-expertise-to-advance-its-investment-banking-ambitions-302975028.html",
+      "source_name": "PR Newswire",
+      "reason": "未发现交易或合作关键词",
+      "published_at": "2026-12-27T05:15:00Z"
+    },
+    {
+      "title": "\"FAMILY FILM AND TV AWARDS\" WINNERS ANNOUNCED FROM TONIGHT'S BROADCAST ON CBS AND PARAMOUNT+",
+      "url": "https://www.prnewswire.com/news-releases/family-film-and-tv-awards-winners-announced-from-tonights-broadcast-on-cbs-and-paramount-302974542.html",
+      "source_name": "PR Newswire",
+      "reason": "未发现交易或合作关键词",
+      "published_at": "2026-12-27T05:10:00Z"
+    },
+    {
+      "title": "NYSE: BIRK INVESTIGATION REMINDER: Birkenstock Holding plc Investors are Encouraged to Contact Kessler Topaz Meltzer & Check, LLP",
+      "url": "https://www.prnewswire.com/news-releases/nyse-birk-investigation-reminder-birkenstock-holding-plc-investors-are-encouraged-to-contact-kessler-topaz-meltzer--check-llp-302974391.html",
+      "source_name": "PR Newswire",
+      "reason": "未发现交易或合作关键词",
+      "published_at": "2026-12-27T01:25:00Z"
+    },
+    {
+      "title": "RCAT Investors Have Opportunity to Lead Red Cat Holdings, Inc. Securities Fraud Lawsuit",
+      "url": "https://www.prnewswire.com/news-releases/rcat-investors-have-opportunity-to-lead-red-cat-holdings-inc-securities-fraud-lawsuit-302974653.html",
+      "source_name": "PR Newswire",
+      "reason": "未发现交易或合作关键词",
+      "published_at": "2026-12-27T01:25:00Z"
+    },
+    {
+      "title": "PCT Investors Have Opportunity to Lead PureCycle Technologies, Inc. Securities Fraud Lawsuit",
+      "url": "https://www.prnewswire.com/news-releases/pct-investors-have-opportunity-to-lead-purecycle-technologies-inc-securities-fraud-lawsuit-302973059.html",
+      "source_name": "PR Newswire",
+      "reason": "未发现交易或合作关键词",
+      "published_at": "2026-12-27T00:33:00Z"
+    },
+    {
+      "title": "Notice of Investigation of SKHY: SK hynix Inc. Investors are Encouraged to Contact Kessler Topaz Meltzer & Check, LLP",
+      "url": "https://www.prnewswire.com/news-releases/notice-of-investigation-of-skhy-sk-hynix-inc-investors-are-encouraged-to-contact-kessler-topaz-meltzer--check-llp-302974372.html",
+      "source_name": "PR Newswire",
+      "reason": "未发现交易或合作关键词",
+      "published_at": "2026-12-27T00:22:00Z"
+    },
+    {
+      "title": "BA Investors Have Opportunity to Lead The Boeing Company Securities Fraud Lawsuit",
+      "url": "https://www.prnewswire.com/news-releases/ba-investors-have-opportunity-to-lead-the-boeing-company-securities-fraud-lawsuit-302974651.html",
+      "source_name": "PR Newswire",
+      "reason": "未发现交易或合作关键词",
+      "published_at": "2026-12-27T00:16:00Z"
+    }
+  ],
+  "notes": [
+    "自动日报覆盖公开披露，对无公告、无通稿的私募合作可能存在遗漏。",
+    "未配置搜索式 AI 时，仅运行固定监管和 RSS 来源。"
+  ],
+  "quality": {
+    "status": "ok",
+    "reason": "全部已启用采集来源成功",
+    "attempted_sources": 4,
+    "successful_sources": 4,
+    "failed_sources": 0,
+    "minimum_successful_sources": 1,
+    "successful_names": [
+      "香港交易所披露易",
+      "巨潮资讯",
+      "SEC EDGAR",
+      "PR Newswire"
+    ],
+    "failed_names": []
+  },
+  "all_sources_ok": true
+}
