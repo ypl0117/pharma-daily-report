@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>医药交易日报-20261230</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { max-width: 100%; overflow-x: hidden; }
+    body {
+      margin: 0;
+      padding: 24px 14px;
+      background: #F7F8FA;
+      color: #1C2230;
+      font-family: "Segoe UI", "Microsoft YaHei", "PingFang SC", Arial, sans-serif;
+      font-size: 14px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: #3D586F; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .page {
+      min-width: 0;
+      max-width: 1280px;
+      margin: 0 auto;
+      background: #fff;
+      border: 1px solid #E2E6EB;
+      box-shadow: 0 2px 10px rgba(30, 40, 55, .08);
+    }
+    .brandbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 15px 32px 13px;
+      border-bottom: 1px solid #E2E6EB;
+    }
+    .wordmark {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 1.2px;
+      color: #1A1F27;
+    }
+    .wordmark span { color: #A8000C; }
+    .brand-meta {
+      text-align: right;
+      font-size: 10.5px;
+      letter-spacing: 1.4px;
+      color: #6B7785;
+    }
+    .brand-meta b { display: block; color: #1A1F27; font-size: 11px; }
+    .rpt-head { padding: 22px 32px 18px; border-bottom: 2px solid #D9DEE4; }
+    .eyebrow {
+      margin-bottom: 9px;
+      color: #6B7785;
+      font-size: 11px;
+      letter-spacing: 1.8px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      padding-bottom: 14px;
+      position: relative;
+      color: #111820;
+      font-size: 23px;
+      font-weight: 600;
+      letter-spacing: .3px;
+    }
+    h1::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 56px;
+      height: 3px;
+      background: #D6000F;
+    }
+    .rpt-sub { color: #4E5A67; font-size: 12.5px; line-height: 1.8; }
+    .rpt-sub b { color: #111820; }
+    .rpt-kpi {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding: 12px 32px 14px;
+      background: #FBFBFC;
+      border-bottom: 1px solid #E2E6EB;
+    }
+    .kpi {
+      flex: 1 1 180px;
+      min-width: 0;
+      padding: 9px 13px 10px 14px;
+      border: 1px solid #E4E8ED;
+      border-left: 3px solid #B9C2CC;
+      background: #fff;
+    }
+    .kpi.hot { background: #FFF6F6; border-color: #F0D4D4; border-left-color: #D6000F; }
+    .kpi b { display: block; color: #1A1F27; font-size: 22px; line-height: 1.25; }
+    .kpi.hot b { color: #C4000D; }
+    .kpi span { display: block; color: #4E5A67; font-size: 11.5px; font-weight: 600; }
+    .kpi i { display: block; margin-top: 3px; color: #8A95A1; font-size: 10.5px; font-style: normal; line-height: 1.55; }
+    .rpt-body { padding: 22px 32px 28px; }
+    h2 {
+      position: relative;
+      margin: 26px 0 12px;
+      padding: 0 0 8px 11px;
+      border-bottom: 1px solid #E2E6EB;
+      color: #111820;
+      font-size: 15.5px;
+      font-weight: 700;
+    }
+    h2:first-child { margin-top: 0; }
+    h2::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -1px;
+      width: 46px;
+      height: 3px;
+      background: #D6000F;
+    }
+    .badge {
+      display: inline-block;
+      margin-left: 8px;
+      padding: 2px 8px 3px;
+      color: #66727F;
+      background: #F4F6F8;
+      border: 1px solid #E2E6EB;
+      border-radius: 2px;
+      font-size: 10.5px;
+      font-weight: 600;
+      vertical-align: 2px;
+    }
+    .badge.red { color: #A8000C; background: #FFF6F6; border-color: #F0D4D4; }
+    .summary {
+      margin: 0 0 16px;
+      padding: 10px 14px;
+      border-left: 3px solid #98A4B1;
+      background: #FAFBFC;
+      color: #303B47;
+      font-size: 14px;
+      line-height: 1.9;
+    }
+    .table-wrap { width: 100%; overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    table.rpt { min-width: 1120px; table-layout: fixed; }
+    thead th {
+      padding: 9px 8px;
+      border: 1px solid #D7DDE3;
+      background: #EDEFF2;
+      color: #5C6875;
+      font-size: 12px;
+      font-weight: 600;
+      text-align: center;
+      vertical-align: middle;
+    }
+    tbody td {
+      padding: 8px 9px;
+      border: 1px solid #DDE2E8;
+      color: #2B333D;
+      vertical-align: top;
+      overflow-wrap: break-word;
+    }
+    tbody tr:nth-child(even) td { background: #F8F9FB; }
+    td.cls { background: #F1F3F6; text-align: center; font-weight: 600; color: #3A4652; }
+    td.ctr { text-align: center; }
+    td.num { font-variant-numeric: tabular-nums; }
+    td.rmk { font-size: 12.5px; line-height: 1.7; }
+    sup a { margin-left: 2px; color: #66727F; font-size: 10px; font-weight: 600; }
+    .status-confirmed { color: #17643A; font-weight: 600; }
+    .status-reported { color: #9A5B00; font-weight: 600; }
+    .empty {
+      padding: 28px 18px;
+      border: 1px dashed #C9D2DB;
+      background: #F9FAFB;
+      color: #66727F;
+      text-align: center;
+    }
+    .health-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .health {
+      padding: 10px 12px;
+      border: 1px solid #DDE2E8;
+      border-left: 3px solid #1C7C4B;
+      background: #fff;
+    }
+    .health.failed { border-left-color: #D6000F; background: #FFF8F8; }
+    .health b { display: block; font-size: 12.5px; }
+    .health span { display: block; margin-top: 2px; color: #5C6875; font-size: 11.5px; }
+    .refs {
+      margin-top: 14px;
+      padding: 16px 18px;
+      border: 1px solid #E2E6EB;
+      background: #F9FAFB;
+      font-size: 12.5px;
+      line-height: 1.85;
+    }
+    .refs h2 { margin-top: 0; }
+    .refs ol { margin: 0; padding-left: 22px; }
+    .refs li { margin-bottom: 7px; }
+    .refs a { word-break: break-all; }
+    .note {
+      margin-top: 14px;
+      padding: 10px 14px;
+      border: 1px dashed #C9D2DB;
+      background: #F9FAFB;
+      color: #66727F;
+      font-size: 12.5px;
+      line-height: 1.8;
+    }
+    details { margin-top: 12px; }
+    summary { cursor: pointer; color: #4E5A67; font-weight: 600; }
+    .rejected-list { margin: 8px 0 0; padding-left: 20px; font-size: 12.5px; }
+    .rpt-foot {
+      display: flex;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 10px 32px 14px;
+      border-top: 3px solid #98A4B1;
+      background: #F5F7F9;
+      color: #8A95A1;
+      font-size: 11px;
+    }
+    .toolbar {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 20;
+      display: flex;
+      gap: 8px;
+    }
+    .toolbar button, .toolbar a {
+      height: 38px;
+      padding: 0 14px;
+      display: inline-flex;
+      align-items: center;
+      border: 1px solid #D6DCE2;
+      border-radius: 6px;
+      background: #fff;
+      color: #374151;
+      box-shadow: 0 4px 14px rgba(31, 41, 55, .12);
+      cursor: pointer;
+      font: inherit;
+    }
+    @media (max-width: 760px) {
+      body { padding: 0; }
+      .page { border: 0; }
+      .brandbar, .rpt-head, .rpt-kpi, .rpt-body { padding-left: 16px; padding-right: 16px; }
+      .brandbar { align-items: flex-start; flex-direction: column; gap: 5px; }
+      .brand-meta { max-width: 100%; text-align: left; letter-spacing: .8px; }
+      .rpt-sub { overflow-wrap: anywhere; }
+      .rpt-kpi { display: grid; grid-template-columns: minmax(0, 1fr); }
+      .kpi { width: 100%; min-width: 0; }
+      .rpt-body { min-width: 0; }
+      .table-wrap { max-width: 100%; }
+      .rpt-foot { padding: 10px 16px 14px; flex-direction: column; }
+      .toolbar { right: 10px; bottom: 10px; }
+    }
+    @media print {
+      @page { size: A4 landscape; margin: 9mm; }
+      body { padding: 0; background: #fff; }
+      .page { max-width: none; border: 0; box-shadow: none; }
+      .toolbar { display: none !important; }
+      .rpt-kpi { background: #FBFBFC !important; }
+      * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+  <div class="brandbar">
+    <div class="wordmark">PHARMA <span>DEAL</span> INTELLIGENCE</div>
+    <div class="brand-meta"><b>BUSINESS DEVELOPMENT INTELLIGENCE</b>DAILY DEALS MONITOR</div>
+  </div>
+
+  <header class="rpt-head">
+    <div class="eyebrow">医药交易日报 | 2026-12-30</div>
+    <h1>医药交易日报</h1>
+    <div class="rpt-sub">
+      数据窗口 <b>2026-12-29 07:50 - 2026-12-30 07:50 CST</b> ｜ 生成日 <b>2026-12-30</b>
+      ｜ 标的范围 <b>仅治疗性药物资产及其技术平台，不含医疗器械、IVD 诊断、医药流通、CDMO/CRO、动保农化</b>
+    </div>
+  </header>
+
+  <section class="rpt-kpi">
+    <div class="kpi hot">
+      <b>3</b>
+      <span>窗口内交易总数</span>
+      <i>confirmed 3 · reported 0</i>
+    </div>
+    <div class="kpi hot">
+      <b>1</b>
+      <span>国内交易</span>
+      <i>自願公告 CF017於印度尼西亞的上市許可：公告及通告 - [其他-業務發展最新情況]</i>
+    </div>
+    <div class="kpi ">
+      <b>0</b>
+      <span>国外交易</span>
+      <i>本期无入选记录</i>
+    </div>
+    <div class="kpi ">
+      <b>0</b>
+      <span>收并购</span>
+      <i>本期无入选记录</i>
+    </div>
+    <div class="kpi hot">
+      <b>2</b>
+      <span>融资</span>
+      <i>南京医药关于公司参与认购广州医药股份有限公司公开挂牌引入战略投资者及定向发行股票暨关联交易的进展公告 · 关于2026年度第二期超短期融资券兑付完成的公告</i>
+    </div>
+  </section>
+
+  <main class="rpt-body">
+    <h2>一、执行摘要<span class="badge">自动生成</span>
+      <span class="badge ">
+        发布质量 ok
+      </span>
+      <span class="badge ">
+        环节正常 6 / 异常 0
+      </span>
+    </h2>
+    <p class="summary">本期共编入 3 条医药交易记录，其中 融资 2 条、国内交易 1 条；confirmed 3 条、reported 0 条。已巡检 4 个来源，汇总证据 3 条，来源异常 0 个。</p>
+
+    <h2>二、交易主表
+      <span class="badge red">十列固定字段</span>
+      <span class="badge">编入 3 条</span>
+    </h2>
+    <div class="table-wrap">
+      <table class="rpt">
+        <colgroup>
+          <col style="width: 7%">
+          <col style="width: 9%">
+          <col style="width: 12%">
+          <col style="width: 12%">
+          <col style="width: 17%">
+          <col style="width: 10%">
+          <col style="width: 10%">
+          <col style="width: 10%">
+          <col style="width: 6%">
+          <col style="width: 7%">
+        </colgroup>
+        <thead>
+          <tr>
+            <th>Class</th>
+            <th>披露时间</th>
+            <th>许可方 / 公司</th>
+            <th>被许可方 / 投资方</th>
+            <th>交易内容</th>
+            <th>药物 / 资产</th>
+            <th>适应症 / 方向</th>
+            <th>金额</th>
+            <th>地区 / 阶段</th>
+            <th>核验说明</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="cls">融资</td>
+            <td class="ctr">
+              2026/12/30 00:00 CST
+              <sup><a href="#s1">[1]</a></sup>
+              <div class="status-confirmed">confirmed</div>
+            </td>
+            <td>南京医药</td>
+            <td>未识别</td>
+            <td>南京医药关于公司参与认购广州医药股份有限公司公开挂牌引入战略投资者及定向发行股票暨关联交易的进展公告</td>
+            <td>待核验</td>
+            <td>待核验</td>
+            <td class="num">未披露</td>
+            <td class="ctr">待核验</td>
+            <td class="rmk">自动候选；请打开来源核验完整条款。</td>
+          </tr>
+          <tr>
+            <td class="cls">国内交易</td>
+            <td class="ctr">
+              2026/12/29 21:28 CST
+              <sup><a href="#s3">[3]</a></sup>
+              <div class="status-confirmed">confirmed</div>
+            </td>
+            <td>長風藥業</td>
+            <td>未识别</td>
+            <td>自願公告 CF017於印度尼西亞的上市許可：公告及通告 - [其他-業務發展最新情況]</td>
+            <td>CF017</td>
+            <td>待核验</td>
+            <td class="num">未披露</td>
+            <td class="ctr">待核验</td>
+            <td class="rmk">自动候选；请打开来源核验完整条款。</td>
+          </tr>
+          <tr>
+            <td class="cls">融资</td>
+            <td class="ctr">
+              2026/12/30 00:00 CST
+              <sup><a href="#s2">[2]</a></sup>
+              <div class="status-confirmed">confirmed</div>
+            </td>
+            <td>中国医药</td>
+            <td>未识别</td>
+            <td>关于2026年度第二期超短期融资券兑付完成的公告</td>
+            <td>待核验</td>
+            <td>待核验</td>
+            <td class="num">付款：人民币502,820,547.95</td>
+            <td class="ctr">中国</td>
+            <td class="rmk">自动候选；请打开来源核验完整条款。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>三、来源与处理健康状态<span class="badge">6 个环节</span></h2>
+    <div class="health-grid">
+      <div class="health ">
+        <b>香港交易所披露易 · 正常</b>
+        <span>
+          获取 47 条 · 相关文档 1 条 · 请求 9 次
+· 24978 ms        </span>
+      </div>
+      <div class="health ">
+        <b>巨潮资讯 · 正常</b>
+        <span>
+          获取 60 条 · 相关文档 2 条 · 请求 16 次
+· 21318 ms        </span>
+      </div>
+      <div class="health ">
+        <b>SEC EDGAR · 正常</b>
+        <span>
+          获取 12 条 · 相关文档 0 条 · 请求 4 次
+· 6074 ms        </span>
+<span>SEC 全文检索只提供文件日期，精确披露时间以最终公告页为准</span>      </div>
+      <div class="health ">
+        <b>PR Newswire · 正常</b>
+        <span>
+          获取 0 条 · 相关文档 0 条 · 请求 1 次
+· 110 ms        </span>
+      </div>
+      <div class="health ">
+        <b>PDF 正文抽取 · 正常</b>
+        <span>
+          获取 3 条 · 相关文档 3 条 · 请求 3 次
+· 3996 ms        </span>
+<span>仅用于已经命中交易关键词的一手公告 PDF；最多读取前 6 页</span>      </div>
+      <div class="health ">
+        <b>搜索式 AI · 正常</b>
+        <span>
+          获取 0 条 · 相关文档 0 条 · 请求 0 次
+        </span>
+<span>未配置 API 或本次运行已跳过</span>      </div>
+    </div>
+
+    <h2>四、来源清单<span class="badge">3 条来源</span></h2>
+    <div class="refs">
+      <ol>
+        <li id="s1">
+          <b>巨潮资讯</b>
+｜2026/12/30 00:00 CST          ｜南京医药关于公司参与认购广州医药股份有限公司公开挂牌引入战略投资者及定向发行股票暨关联交易的进展公告
+          ｜<a href="https://static.cninfo.com.cn/finalpage/2026-12-30/1225754778.PDF" target="_blank" rel="noopener">https://static.cninfo.com.cn/finalpage/2026-12-30/1225754778.PDF</a>
+        </li>
+        <li id="s2">
+          <b>巨潮资讯</b>
+｜2026/12/30 00:00 CST          ｜关于2026年度第二期超短期融资券兑付完成的公告
+          ｜<a href="https://static.cninfo.com.cn/finalpage/2026-12-30/1225753506.PDF" target="_blank" rel="noopener">https://static.cninfo.com.cn/finalpage/2026-12-30/1225753506.PDF</a>
+        </li>
+        <li id="s3">
+          <b>香港交易所披露易</b>
+｜2026/12/29 21:28 CST          ｜自願公告 CF017於印度尼西亞的上市許可
+          ｜<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122901480_c.pdf" target="_blank" rel="noopener">https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122901480_c.pdf</a>
+        </li>
+      </ol>
+    </div>
+
+    <details>
+      <summary>查看自动排除记录（50 条）</summary>
+      <ul class="rejected-list">
+        <li>
+          關連交易 建議重組，涉及（其中包括） (1) 修訂現有可換股債券之條款及條件；及 (2) 根據特別授權發行新可換股債券；及 (3) 按於記錄日期每持有一(1)股現有股份獲發三(3)股供股股份之基準進行建議供股 （全面包銷基準）；及 恢復買賣
+          ｜<span>未发现治疗性药物资产线索</span>
+          ｜<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123000010_c.pdf" target="_blank" rel="noopener">来源</a>
+        </li>
+        <li>
+          (1) 根據特別授權認購新股份；(2) 建議於完成後委任執行董事及行政總裁；及 (3) 建議更新一般性授權
+          ｜<span>未发现治疗性药物资产线索</span>
+          ｜<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122901582_c.pdf" target="_blank" rel="noopener">来源</a>
+        </li>
+        <li>
+          完成根據一般授權配售新股份
+          ｜<span>未发现治疗性药物资产线索</span>
+          ｜<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122901001_c.pdf" target="_blank" rel="noopener">来源</a>
+        </li>
+        <li>
+          完成根據一般授權認購新股份
+          ｜<span>未发现治疗性药物资产线索</span>
+          ｜<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122900937_c.pdf" target="_blank" rel="noopener">来源</a>
+        </li>
+        <li>
+          補充公告 - 債務資本化 - 根據一般授權發行新股份
+          ｜<span>未发现治疗性药物资产线索</span>
+          ｜<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122900683_c.pdf" target="_blank" rel="noopener">来源</a>
+        </li>
+        <li>
+          完成關連交易 - 涉及根據特別授權發行可換股優先股的貸款資本化
+          ｜<span>未发现治疗性药物资产线索</span>
+          ｜<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122900561_c.pdf" target="_blank" rel="noopener">来源</a>
+        </li>
+        <li>
+          進一步公佈 關於境內債券重組 根據一般授權發行新股份
+          ｜<span>未发现治疗性药物资产线索</span>
+          ｜<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122900417_c.pdf" target="_blank" rel="noopener">来源</a>
+        </li>
+        <li>
+          建議發行股份及購回股份之一般授權、重選董事、建議續聘核數師、建議修訂現有組織章程細則及採納新組織章程細則及股東周年大會通告
+          ｜<span>未发现治疗性药物资产线索</span>
+          ｜<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122900413_c.pdf" target="_blank" rel="noopener">来源</a>
+        </li>
+        <li>
+          自願性公告 根據一般授權於場內購回H股的意向
+          ｜<span>未发现治疗性药物资产线索</span>
+          ｜<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122900242_c.pdf" target="_blank" rel="noopener">来源</a>
+        </li>
+        <li>
+          終止與 GenHunter 訂立的許可協議項下的持續關連交易
+          ｜<span>未发现治疗性药物资产线索</span>
+          ｜<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123000004_c.pdf" target="_blank" rel="noopener">来源</a>
+        </li>
+        <li>
+          須予披露交易 收購目標公司股權
+          ｜<span>未发现治疗性药物资产线索</span>
+          ｜<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122901502_c.pdf" target="_blank" rel="noopener">来源</a>
+        </li>
+        <li>
+          有關收購該物業的主要交易
+          ｜<span>未发现治疗性药物资产线索</span>
+          ｜<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122901450_c.pdf" target="_blank" rel="noopener">来源</a>
+        </li>
+        <li>
+          內幕消息 - 有關建議收購電動車充電業務及建議集資之諒解備忘錄
+          ｜<span>未发现治疗性药物资产线索</span>
+          ｜<a href="https://www1.hkexnews.hk/listedco/listconews/gem/2026/1229/2026122901444_c.pdf" target="_blank" rel="noopener">来源</a>
+        </li>
+        <li>
+          內幕消息 - 有關可能收購事項的協議備忘錄
+          ｜<span>未发现治疗性药物资产线索</span>
+          ｜<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122901360_c.pdf" target="_blank" rel="noopener">来源</a>
+        </li>
+        <li>
+          有關收購苗木之須予披露交易之補充公告
+          ｜<span>未发现治疗性药物资产线索</span>
+          ｜<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122901290_c.pdf" target="_blank" rel="noopener">来源</a>
+        </li>
+        <li>
+          有關收購目標公司15%股權之須予披露交易之補充公告
+          ｜<span>未发现治疗性药物资产线索</span>
+          ｜<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122901274_c.pdf" target="_blank" rel="noopener">来源</a>
+        </li>
+        <li>
+          關連交易 - 收購潤豐智慧科技20%股權
+          ｜<span>未发现治疗性药物资产线索</span>
+          ｜<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122901254_c.pdf" target="_blank" rel="noopener">来源</a>
+        </li>
+        <li>
+          聯合公佈 (1) 弘雅資本有限公司為及代表LUMINA HOLDINGS LIMITED就收購榮豐集團亞洲有限公司之全部已發行股份（LUMINA HOLDINGS LIMITED、其最終實益擁有人及任何彼等之一致行動人士已擁有或同意將予收購者除外）作出強制性無條件現金要約截止 (2) 要約結果 (3) 要約的結算及 (4) 本公司的公眾持股量
+          ｜<span>未发现治疗性药物资产线索</span>
+          ｜<a href="https://www1.hkexnews.hk/listedco/listconews/gem/2026/1229/2026122901129_c.pdf" target="_blank" rel="noopener">来源</a>
+        </li>
+        <li>
+          有關建議透過公開招標收購北京機器人租賃股權之可能須予披露及關連交易
+          ｜<span>未发现治疗性药物资产线索</span>
+          ｜<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122901099_c.pdf" target="_blank" rel="noopener">来源</a>
+        </li>
+        <li>
+          有關收購埃斯頓江蘇智能44.8601%股權完成的公告
+          ｜<span>未发现治疗性药物资产线索</span>
+          ｜<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122900935_c.pdf" target="_blank" rel="noopener">来源</a>
+        </li>
+        <li>
+          有關收購物業須予披露交易進一步延長建議完成日期
+          ｜<span>未发现治疗性药物资产线索</span>
+          ｜<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122900773_c.pdf" target="_blank" rel="noopener">来源</a>
+        </li>
+        <li>
+          須予披露交易—收購設備
+          ｜<span>未发现治疗性药物资产线索</span>
+          ｜<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122900517_c.pdf" target="_blank" rel="noopener">来源</a>
+        </li>
+        <li>
+          根據《收購守則》規則22作出的交易披露
+          ｜<span>未发现治疗性药物资产线索</span>
+          ｜<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122900326_c.pdf" target="_blank" rel="noopener">来源</a>
+        </li>
+        <li>
+          根據《收購守則》規則22作出的交易披露
+          ｜<span>未发现治疗性药物资产线索</span>
+          ｜<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122900325_c.pdf" target="_blank" rel="noopener">来源</a>
+        </li>
+        <li>
+          根據《收購守則》規則22作出的交易披露
+          ｜<span>未发现治疗性药物资产线索</span>
+          ｜<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122900322_c.pdf" target="_blank" rel="noopener">来源</a>
+        </li>
+        <li>
+          聯合公告：(1) 完成建議非常重大出售事項及關連人士交易；(2) 建議特別分派及建議2026年度第二次中期分派；(3) 建議終止、建議清算、建議除牌及建議撤銷認可順豐房地產投資信託基金；及(4) 收購守則規則2註釋7的適用情況
+          ｜<span>未发现治疗性药物资产线索</span>
+          ｜<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122900278_c.pdf" target="_blank" rel="noopener">来源</a>
+        </li>
+        <li>
+          主要交易 訂立有關收購目標公司全部股權的補充協議
+          ｜<span>未发现治疗性药物资产线索</span>
+          ｜<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122900244_c.pdf" target="_blank" rel="noopener">来源</a>
+        </li>
+        <li>
+          海外監管公告 海信家電集團股份有限公司關於簽訂《業務合作協議》暨日常關聯交易預計公告
+          ｜<span>未发现治疗性药物资产线索</span>
+          ｜<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122901525_c.pdf" target="_blank" rel="noopener">来源</a>
+        </li>
+        <li>
+          持續關連交易 - 二零二六年戰略合作協議
+          ｜<span>未发现治疗性药物资产线索</span>
+          ｜<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122901252_c.pdf" target="_blank" rel="noopener">来源</a>
+        </li>
+        <li>
+          有關戰略合作協議的進展公告
+          ｜<span>仅命中一般合作和泛医药公司名称，未发现具体药物资产交易</span>
+          ｜<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122901077_c.pdf" target="_blank" rel="noopener">来源</a>
+        </li>
+        <li>
+          自願性公佈 有關潛在業務合作之諒解備忘錄
+          ｜<span>未发现治疗性药物资产线索</span>
+          ｜<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122900719_c.pdf" target="_blank" rel="noopener">来源</a>
+        </li>
+        <li>
+          合作協議
+          ｜<span>未发现治疗性药物资产线索</span>
+          ｜<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122900705_c.pdf" target="_blank" rel="noopener">来源</a>
+        </li>
+        <li>
+          須予披露及關連交易 就杭州土地簽署合作協議及股東特別大會通告
+          ｜<span>未发现治疗性药物资产线索</span>
+          ｜<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122900671_c.pdf" target="_blank" rel="noopener">来源</a>
+        </li>
+        <li>
+          TERMINATION OF CONTINUING CONNECTED TRANSACTIONS UNDER THE LICENSE AGREEMENT WITH GENHUNTER
+          ｜<span>未发现治疗性药物资产线索</span>
+          ｜<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123000003.pdf" target="_blank" rel="noopener">来源</a>
+        </li>
+        <li>
+          DISCLOSEABLE TRANSACTION ACQUISITION OF EQUITY INTERESTS IN THE TARGET COMPANY
+          ｜<span>未发现治疗性药物资产线索</span>
+          ｜<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122901501.pdf" target="_blank" rel="noopener">来源</a>
+        </li>
+        <li>
+          MAJOR TRANSACTION IN RELATION TO ACQUISITION OF PROPERTY
+          ｜<span>未发现治疗性药物资产线索</span>
+          ｜<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122901449.pdf" target="_blank" rel="noopener">来源</a>
+        </li>
+        <li>
+          INSIDE INFORMATION - MEMORANDUM OF UNDERSTANDING IN RELATION TO PROPOSED ACQUISITION OF EV CHARGING BUSINESS AND PROPOSED UNDRAISING
+          ｜<span>未发现治疗性药物资产线索</span>
+          ｜<a href="https://www1.hkexnews.hk/listedco/listconews/gem/2026/1229/2026122901443.pdf" target="_blank" rel="noopener">来源</a>
+        </li>
+        <li>
+          INSIDE INFORMATION - MEMORANDUM OF AGREEMENT IN RESPECT OF POSSIBLE ACQUISITION
+          ｜<span>未发现治疗性药物资产线索</span>
+          ｜<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122901359.pdf" target="_blank" rel="noopener">来源</a>
+        </li>
+        <li>
+          SUPPLEMENTAL ANNOUNCEMENT IN RELATION TO DISCLOSEABLE TRANSACTION IN RELATION TO THE ACQUISITION OF NURSERY STOCK
+          ｜<span>未发现治疗性药物资产线索</span>
+          ｜<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122901289.pdf" target="_blank" rel="noopener">来源</a>
+        </li>
+        <li>
+          SUPPLEMENTAL ANNOUNCEMENT TO THE DISCLOSEABLE TRANSACTIONS ON ACQUISITIONS OF 15% EQUITY INTERESTS IN THE TARGET COMPANY
+          ｜<span>未发现治疗性药物资产线索</span>
+          ｜<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122901273.pdf" target="_blank" rel="noopener">来源</a>
+        </li>
+        <li>
+          CONNECTED TRANSACTIONS - ACQUISITION OF 20% EQUITY INTERESTS OF RUNFENG INTELLIGENT TECHNOLOGY
+          ｜<span>未发现治疗性药物资产线索</span>
+          ｜<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122901253.pdf" target="_blank" rel="noopener">来源</a>
+        </li>
+        <li>
+          POSSIBLE DISCLOSEABLE AND CONNECTED TRANSACTION IN RELATION TO THE PROPOSED ACQUISITION OF EQUITY INTEREST IN BRFL THROUGH PUBLIC TENDER
+          ｜<span>未发现治疗性药物资产线索</span>
+          ｜<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122901098.pdf" target="_blank" rel="noopener">来源</a>
+        </li>
+        <li>
+          ANNOUNCEMENT ON THE COMPLETION OF THE ACQUISITION OF 44.8601% EQUITY INTEREST IN ESTUN INTELLIGENT (JIANGSU)
+          ｜<span>未发现治疗性药物资产线索</span>
+          ｜<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122900934.pdf" target="_blank" rel="noopener">来源</a>
+        </li>
+        <li>
+          FURTHER EXTENSION OF PROPOSED COMPLETION DATE IN RELATION TO DISCLOSEABLE TRANSACTION REGARDING ACQUISITION OF PROPERTY
+          ｜<span>未发现治疗性药物资产线索</span>
+          ｜<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122900772.pdf" target="_blank" rel="noopener">来源</a>
+        </li>
+        <li>
+          DISCLOSEABLE TRANSACTIONS - ACQUISITION OF EQUIPMENT
+          ｜<span>未发现治疗性药物资产线索</span>
+          ｜<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122900516.pdf" target="_blank" rel="noopener">来源</a>
+        </li>
+        <li>
+          MAJOR TRANSACTION ENTERING INTO THE SUPPLEMENTAL AGREEMENT IN RELATION TO THE ACQUISITION OF ENTIRE EQUITY INTEREST IN THE TARGET COMPANY
+          ｜<span>未发现治疗性药物资产线索</span>
+          ｜<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122900243.pdf" target="_blank" rel="noopener">来源</a>
+        </li>
+        <li>
+          北京热景生物技术股份有限公司关于参股公司尧景基因签署合作许可协议的公告
+          ｜<span>未发现治疗性药物资产线索</span>
+          ｜<a href="https://static.cninfo.com.cn/finalpage/2026-12-30/1225756066.PDF" target="_blank" rel="noopener">来源</a>
+        </li>
+        <li>
+          鲁抗医药关于收到盐酸乙哌立松片补充申请批准通知书暨成为药品上市许可持有人的公告
+          ｜<span>命中排除范围：补充申请</span>
+          ｜<a href="https://static.cninfo.com.cn/finalpage/2026-12-30/1225753223.PDF" target="_blank" rel="noopener">来源</a>
+        </li>
+        <li>
+          收购报告书摘要
+          ｜<span>未发现治疗性药物资产线索</span>
+          ｜<a href="https://static.cninfo.com.cn/finalpage/2026-12-30/1225756231.pdf" target="_blank" rel="noopener">来源</a>
+        </li>
+        <li>
+          关于公司拟通过公开摘牌方式参与收购江苏镨芯电子科技有限公司部分股权的公告
+          ｜<span>未发现治疗性药物资产线索</span>
+          ｜<a href="https://static.cninfo.com.cn/finalpage/2026-12-30/1225756112.PDF" target="_blank" rel="noopener">来源</a>
+        </li>
+      </ul>
+    </details>
+
+    <h2>五、方法说明与边界</h2>
+    <div class="note">
+      <div>· 自动日报覆盖公开披露，对无公告、无通稿的私募合作可能存在遗漏。</div>
+      <div>· 未配置搜索式 AI 时，仅运行固定监管和 RSS 来源。</div>
+      <div>· confirmed 表示已命中交易所或监管一手来源；reported 表示仅由媒体或搜索候选支持。</div>
+      <div>· 金额保留披露原文，不自动推断未披露金额；具体交易条款以原始链接为准。</div>
+    </div>
+  </main>
+
+  <footer class="rpt-foot">
+    <div>DAILY DEALS MONITOR｜公开监管披露 + 公司/新闻来源 + 可选 AI 搜索发现</div>
+    <div>生成时间：2026/12/30 14:40 CST｜版本 0.1</div>
+  </footer>
+</div>
+<div class="toolbar">
+  <a href="../index.html">历史日报</a>
+  <button type="button" onclick="window.print()">打印 / PDF</button>
+</div>
+</body>
+</html>
