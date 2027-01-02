@@ -1,0 +1,312 @@
+{
+  "report_date": "2027-01-02",
+  "title": "医药交易日报",
+  "window_start": "2026-12-31T23:50:00Z",
+  "window_end": "2027-01-01T23:50:00Z",
+  "generated_at": "2027-01-02T06:35:43.177251Z",
+  "scope": "仅治疗性药物资产及其技术平台，不含医疗器械、IVD 诊断、医药流通、CDMO/CRO、动保农化",
+  "summary": "本期共编入 1 条医药交易记录，其中 收并购 1 条；confirmed 0 条、reported 1 条。已巡检 4 个来源，汇总证据 1 条，来源异常 0 个。",
+  "kpis": [
+    {
+      "value": 1,
+      "label": "窗口内交易总数",
+      "detail": "confirmed 0 · reported 1",
+      "hot": true
+    },
+    {
+      "value": 0,
+      "label": "国内交易",
+      "detail": "本期无入选记录",
+      "hot": false
+    },
+    {
+      "value": 0,
+      "label": "国外交易",
+      "detail": "本期无入选记录",
+      "hot": false
+    },
+    {
+      "value": 1,
+      "label": "收并购",
+      "detail": "RxWellness Spine & Health Begins National Expansion With Acquisition o",
+      "hot": true
+    },
+    {
+      "value": 0,
+      "label": "融资",
+      "detail": "本期无入选记录",
+      "hot": false
+    }
+  ],
+  "events": [
+    {
+      "event_id": "95a23e07f425be80",
+      "category": "收并购",
+      "announcement_at": "2027-01-01T20:00:00Z",
+      "licensor": "未识别",
+      "licensee": "未识别",
+      "transaction": "RxWellness Spine & Health Begins National Expansion With Acquisition of Olympia Chiropractic & Physical Therapy, Adding Four Chicago Clinics：CHICAGO, Jan. 1, 2027 /PRNewswire/ -- RxWellness Spine & Health, a multidisciplinary chiropractic and wellness organization based in Northern Virginia, today announced its acquisition of and partnership with Olympia Chiropractic & Physical Therapy, a four-clinic practice that has served...",
+      "asset": "待核验",
+      "indication": "待核验",
+      "amount": "未披露",
+      "region_stage": "待核验",
+      "notes": "自动候选；请打开来源核验完整条款。",
+      "status": "reported",
+      "score": 7,
+      "source_urls": [
+        "https://www.prnewswire.com/news-releases/rxwellness-spine--health-begins-national-expansion-with-acquisition-of-olympia-chiropractic--physical-therapy-adding-four-chicago-clinics-302975779.html"
+      ],
+      "evidence": [
+        {
+          "source_name": "PR Newswire",
+          "url": "https://www.prnewswire.com/news-releases/rxwellness-spine--health-begins-national-expansion-with-acquisition-of-olympia-chiropractic--physical-therapy-adding-four-chicago-clinics-302975779.html",
+          "title": "RxWellness Spine & Health Begins National Expansion With Acquisition of Olympia Chiropractic & Physical Therapy, Adding Four Chicago Clinics",
+          "quote": "CHICAGO, Jan. 1, 2027 /PRNewswire/ -- RxWellness Spine & Health, a multidisciplinary chiropractic and wellness organization based in Northern Virginia, today announced its acquisition of and partnership with Olympia Chiropractic & Physical Therapy, a four-clinic practice that has served...",
+          "published_at": "2027-01-01T20:00:00Z"
+        }
+      ],
+      "source_kinds": [
+        "pr_newswire"
+      ],
+      "reject_reason": ""
+    }
+  ],
+  "references": [
+    {
+      "source_name": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/rxwellness-spine--health-begins-national-expansion-with-acquisition-of-olympia-chiropractic--physical-therapy-adding-four-chicago-clinics-302975779.html",
+      "title": "RxWellness Spine & Health Begins National Expansion With Acquisition of Olympia Chiropractic & Physical Therapy, Adding Four Chicago Clinics",
+      "quote": "CHICAGO, Jan. 1, 2027 /PRNewswire/ -- RxWellness Spine & Health, a multidisciplinary chiropractic and wellness organization based in Northern Virginia, today announced its acquisition of and partnership with Olympia Chiropractic & Physical Therapy, a four-clinic practice that has served...",
+      "published_at": "2027-01-01T20:00:00Z"
+    }
+  ],
+  "source_status": [
+    {
+      "name": "香港交易所披露易",
+      "kind": "hkex",
+      "ok": true,
+      "fetched": 0,
+      "matched": 0,
+      "requests": 9,
+      "duration_ms": 23703,
+      "error": "",
+      "notes": []
+    },
+    {
+      "name": "巨潮资讯",
+      "kind": "cninfo",
+      "ok": true,
+      "fetched": 0,
+      "matched": 0,
+      "requests": 16,
+      "duration_ms": 23919,
+      "error": "",
+      "notes": []
+    },
+    {
+      "name": "SEC EDGAR",
+      "kind": "sec",
+      "ok": true,
+      "fetched": 5,
+      "matched": 0,
+      "requests": 4,
+      "duration_ms": 5856,
+      "error": "",
+      "notes": [
+        "SEC 全文检索只提供文件日期，精确披露时间以最终公告页为准"
+      ]
+    },
+    {
+      "name": "PR Newswire",
+      "kind": "pr_newswire",
+      "ok": true,
+      "fetched": 15,
+      "matched": 1,
+      "requests": 1,
+      "duration_ms": 34,
+      "error": "",
+      "notes": []
+    },
+    {
+      "name": "PDF 正文抽取",
+      "kind": "pdf_enrich",
+      "ok": true,
+      "fetched": 0,
+      "matched": 0,
+      "requests": 0,
+      "duration_ms": 0,
+      "error": "",
+      "notes": [
+        "未发现需要抽取的候选 PDF"
+      ]
+    },
+    {
+      "name": "搜索式 AI",
+      "kind": "ai_search",
+      "ok": true,
+      "fetched": 0,
+      "matched": 0,
+      "requests": 0,
+      "duration_ms": 0,
+      "error": "",
+      "notes": [
+        "未配置 API 或本次运行已跳过"
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "title": "Stellantis N.V.  (STLA)  (CIK 0001605484) - 6-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/000160548426000114/0001605484-26-000114/a99112302026.htm",
+      "source_name": "SEC EDGAR",
+      "reason": "未发现交易或合作关键词",
+      "published_at": "2026-12-31T00:00:00Z"
+    },
+    {
+      "title": "SINOVAC BIOTECH LTD  (SVA)  (CIK 0001084201) - 6-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/000121390026134228/0001213900-26-134228/ea031709101ex99-1.htm",
+      "source_name": "SEC EDGAR",
+      "reason": "未发现交易或合作关键词",
+      "published_at": "2026-12-31T00:00:00Z"
+    },
+    {
+      "title": "Intercure Ltd.  (INCR)  (CIK 0001857030) - 6-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/000149315226058975/0001493152-26-058975/ex99-1.htm",
+      "source_name": "SEC EDGAR",
+      "reason": "未发现交易或合作关键词",
+      "published_at": "2026-12-31T00:00:00Z"
+    },
+    {
+      "title": "KOREA ELECTRIC POWER CORP  (KEP)  (CIK 0000887225) - 6-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/000119312526515868/0001193125-26-515868/d71609d6k.htm",
+      "source_name": "SEC EDGAR",
+      "reason": "未发现交易或合作关键词",
+      "published_at": "2026-12-31T00:00:00Z"
+    },
+    {
+      "title": "Chromarie International Ltd  (CIK 0002088383) - 6-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/000118518526006343/0001185185-26-006343/chromarieex99-2.htm",
+      "source_name": "SEC EDGAR",
+      "reason": "未发现交易或合作关键词",
+      "published_at": "2026-12-31T00:00:00Z"
+    },
+    {
+      "title": "STATEMENT FROM BRENDAN DASSEY'S ATTORNEYS FROM AND JUSTICE FOR ALL",
+      "url": "https://www.prnewswire.com/news-releases/statement-from-brendan-dasseys-attorneys-from-and-justice-for-all-302977253.html",
+      "source_name": "PR Newswire",
+      "reason": "未发现交易或合作关键词",
+      "published_at": "2027-01-01T20:51:00Z"
+    },
+    {
+      "title": "WorldOS's annualized revenue estimated at $20 million or more",
+      "url": "https://www.prnewswire.com/news-releases/worldoss-annualized-revenue-estimated-at-20-million-or-more-302977248.html",
+      "source_name": "PR Newswire",
+      "reason": "未发现交易或合作关键词",
+      "published_at": "2027-01-01T19:48:00Z"
+    },
+    {
+      "title": "Alec H. King Begins Tenure as President and CEO of Memorial Hermann Health System",
+      "url": "https://www.prnewswire.com/news-releases/alec-h-king-begins-tenure-as-president-and-ceo-of-memorial-hermann-health-system-302977235.html",
+      "source_name": "PR Newswire",
+      "reason": "未发现交易或合作关键词",
+      "published_at": "2027-01-01T15:30:00Z"
+    },
+    {
+      "title": "Florastor®, a Leader in Probiotic Science, Champions Wellness That's Built to Last This New Year in Collaboration with ClassPass",
+      "url": "https://www.prnewswire.com/news-releases/florastor-a-leader-in-probiotic-science-champions-wellness-thats-built-to-last-this-new-year-in-collaboration-with-classpass-302976661.html",
+      "source_name": "PR Newswire",
+      "reason": "未发现治疗性药物资产线索",
+      "published_at": "2027-01-01T15:14:00Z"
+    },
+    {
+      "title": "Synavelle to Unveil Brainwave-Adaptive Earbuds for Restorative Sleep at CES 2027",
+      "url": "https://www.prnewswire.com/news-releases/synavelle-to-unveil-brainwave-adaptive-earbuds-for-restorative-sleep-at-ces-2027-302976923.html",
+      "source_name": "PR Newswire",
+      "reason": "未发现交易或合作关键词",
+      "published_at": "2027-01-01T15:08:00Z"
+    },
+    {
+      "title": "Labor & Employment Attorneys, at Blumenthal Nordrehaug Bhowmik De Blouw LLP, File Suit Against Arthur J. Gallagher Service Company, LLC for Alleged Failure to Pay Accurate Wages",
+      "url": "https://www.prnewswire.com/news-releases/labor--employment-attorneys-at-blumenthal-nordrehaug-bhowmik-de-blouw-llp-file-suit-against-arthur-j-gallagher-service-company-llc-for-alleged-failure-to-pay-accurate-wages-302972522.html",
+      "source_name": "PR Newswire",
+      "reason": "未发现交易或合作关键词",
+      "published_at": "2027-01-01T15:00:00Z"
+    },
+    {
+      "title": "TCL CSOT and MSI Unveil World's First 27-Inch 4K 120Hz IJP OLED Monitor",
+      "url": "https://www.prnewswire.com/news-releases/tcl-csot-and-msi-unveil-worlds-first-27-inch-4k-120hz-ijp-oled-monitor-302976959.html",
+      "source_name": "PR Newswire",
+      "reason": "未发现交易或合作关键词",
+      "published_at": "2027-01-01T15:00:00Z"
+    },
+    {
+      "title": "Alibaba Group Holding (BABA) Scrutinized Over Reported Links to Megaspeed, Hagens Berman Invites Investors Who Suffered Over $1 Million in Losses to Contact its Attorneys Regarding the Case and January 19, 2027 Lead Plaintiff Deadline",
+      "url": "https://www.prnewswire.com/news-releases/alibaba-group-holding-baba-scrutinized-over-reported-links-to-megaspeed-hagens-berman-invites-investors-who-suffered-over-1-million-in-losses-to-contact-its-attorneys-regarding-the-case-and-january-19-2027-lead-plaintiff-dead-302976781.html",
+      "source_name": "PR Newswire",
+      "reason": "未发现交易或合作关键词",
+      "published_at": "2027-01-01T15:00:00Z"
+    },
+    {
+      "title": "Stryker Corporation (SYK) Faces Securities Class Action Amid Questions About Inari Being \"Fully Operational\"",
+      "url": "https://www.prnewswire.com/news-releases/stryker-corporation-syk-faces-securities-class-action-amid-questions-about-inari-being-fully-operational-302976775.html",
+      "source_name": "PR Newswire",
+      "reason": "未发现交易或合作关键词",
+      "published_at": "2027-01-01T15:00:00Z"
+    },
+    {
+      "title": "ALHC INVESTOR ALERT: Hagens Berman Urges Alignment Healthcare (NASDAQ: ALHC) Investors with Substantial Losses to Contact Firm Ahead of Feb. 19, 2027 Lead Plaintiff Deadline",
+      "url": "https://www.prnewswire.com/news-releases/alhc-investor-alert-hagens-berman-urges-alignment-healthcare-nasdaq-alhc-investors-with-substantial-losses-to-contact-firm-ahead-of-feb-19-2027-lead-plaintiff-deadline-302976782.html",
+      "source_name": "PR Newswire",
+      "reason": "未发现交易或合作关键词",
+      "published_at": "2027-01-01T15:00:00Z"
+    },
+    {
+      "title": "Intel (INTC) Faces Expanded Class Period in Pending Securities Lawsuit - Hagens Berman",
+      "url": "https://www.prnewswire.com/news-releases/intel-intc-faces-expanded-class-period-in-pending-securities-lawsuit--hagens-berman-302976785.html",
+      "source_name": "PR Newswire",
+      "reason": "未发现交易或合作关键词",
+      "published_at": "2027-01-01T15:00:00Z"
+    },
+    {
+      "title": "Fervo Energy Company (NASDAQ: FRVO) Securities Class Action: Hagens Berman Alerts FRVO IPO Investors of Jan. 19, 2027 Lead Plaintiff Deadline Following Q3 2026 Losses and Technology Disclosures",
+      "url": "https://www.prnewswire.com/news-releases/fervo-energy-company-nasdaq-frvo-securities-class-action-hagens-berman-alerts-frvo-ipo-investors-of-jan-19-2027-lead-plaintiff-deadline-following-q3-2026-losses-and-technology-disclosures-302976786.html",
+      "source_name": "PR Newswire",
+      "reason": "未发现交易或合作关键词",
+      "published_at": "2027-01-01T15:00:00Z"
+    },
+    {
+      "title": "ServiceNow (NOW) Faces Securities Class Action Amid Surprise cRPO Sequential Growth Slowdown, $42 Billion Market Value Erased - Hagens Berman",
+      "url": "https://www.prnewswire.com/news-releases/servicenow-now-faces-securities-class-action-amid-surprise-crpo-sequential-growth-slowdown-42-billion-market-value-erased--hagens-berman-302976789.html",
+      "source_name": "PR Newswire",
+      "reason": "未发现交易或合作关键词",
+      "published_at": "2027-01-01T15:00:00Z"
+    },
+    {
+      "title": "Medline Inc. (NASDAQ: MDLN) Securities Class Action: Hagens Berman Alerts Investors in $MDLN Stock Fraud Lawsuit Ahead of January 25, 2027 Lead Plaintiff Deadline",
+      "url": "https://www.prnewswire.com/news-releases/medline-inc-nasdaq-mdln-securities-class-action-hagens-berman-alerts-investors-in-mdln-stock-fraud-lawsuit-ahead-of-january-25-2027-lead-plaintiff-deadline-302976790.html",
+      "source_name": "PR Newswire",
+      "reason": "未发现交易或合作关键词",
+      "published_at": "2027-01-01T15:00:00Z"
+    }
+  ],
+  "notes": [
+    "自动日报覆盖公开披露，对无公告、无通稿的私募合作可能存在遗漏。",
+    "未配置搜索式 AI 时，仅运行固定监管和 RSS 来源。"
+  ],
+  "quality": {
+    "status": "ok",
+    "reason": "全部已启用采集来源成功",
+    "attempted_sources": 4,
+    "successful_sources": 4,
+    "failed_sources": 0,
+    "minimum_successful_sources": 1,
+    "successful_names": [
+      "香港交易所披露易",
+      "巨潮资讯",
+      "SEC EDGAR",
+      "PR Newswire"
+    ],
+    "failed_names": []
+  },
+  "all_sources_ok": true
+}
